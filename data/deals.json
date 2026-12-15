@@ -1,23 +1,22 @@
 {
-  "updatedAt": "2026-12-15T06:21:02Z",
+  "updatedAt": "2026-12-15T07:21:01Z",
   "weekLabel": "Week of Dec 14",
   "title": "What's A Good Deal?",
-  "catalogueRevision": 618,
+  "catalogueRevision": 619,
   "lastRefresh": {
-    "at": "2026-12-15T06:21:02Z",
+    "at": "2026-12-15T07:21:01Z",
     "source": "hourly_refresh",
     "before": 631,
-    "after": 631,
-    "added": 2,
-    "removed": 22,
-    "newegg_checked_recently": 515,
-    "newegg_not_found": 44,
+    "after": 630,
+    "added": 0,
+    "removed": 21,
+    "newegg_checked_recently": 518,
+    "newegg_not_found": 42,
     "denon_verified": 3,
-    "newegg_verified": 1,
     "brand_sales_found": 402,
     "brand_sales_shown": 68,
-    "apiCalls": 256,
-    "images_checked": 17,
+    "apiCalls": 232,
+    "images_checked": 3,
     "images_removed": 0,
     "photos_found": 0,
     "photos_missing": 0
@@ -48,8 +47,8 @@
       "low30": 399.99,
       "high30": 463.99,
       "typical30": 399.99,
-      "historyDays": 33,
-      "trackedDays30": 23.2,
+      "historyDays": 34,
+      "trackedDays30": 23.3,
       "lowest30": true,
       "wasUnseen": true
     },
@@ -109,7 +108,7 @@
       "high30": 609.99,
       "typical30": 609.99,
       "historyDays": 24,
-      "trackedDays30": 23.7,
+      "trackedDays30": 23.8,
       "wasUnseen": true
     },
     {
@@ -197,7 +196,7 @@
       "low30": 879.99,
       "high30": 934.99,
       "typical30": 934.99,
-      "historyDays": 33,
+      "historyDays": 34,
       "trackedDays30": 17.0,
       "lowest30": true,
       "wasUnseen": true
@@ -285,7 +284,7 @@
       "low30": 819.99,
       "high30": 859.99,
       "typical30": 849.99,
-      "historyDays": 33,
+      "historyDays": 34,
       "trackedDays30": 30.0,
       "lowest30": true,
       "wasUnseen": true
@@ -315,7 +314,7 @@
       "low30": 1439.99,
       "high30": 1599.99,
       "typical30": 1539.99,
-      "historyDays": 33,
+      "historyDays": 34,
       "trackedDays30": 30.0,
       "wasUnseen": true
     },
@@ -404,7 +403,7 @@
       "low30": 919.99,
       "high30": 919.99,
       "typical30": 919.99,
-      "historyDays": 33,
+      "historyDays": 34,
       "trackedDays30": 30.0,
       "wasUnseen": true
     },
@@ -433,7 +432,7 @@
       "low30": 679.99,
       "high30": 679.99,
       "typical30": 679.99,
-      "historyDays": 33,
+      "historyDays": 34,
       "trackedDays30": 30.0,
       "wasUnseen": true
     },
@@ -462,7 +461,7 @@
       "low30": 1045.0,
       "high30": 1079.99,
       "typical30": 1079.99,
-      "historyDays": 33,
+      "historyDays": 34,
       "trackedDays30": 30.0,
       "wasUnseen": true
     },
@@ -521,7 +520,7 @@
       "low30": 749.99,
       "high30": 749.99,
       "typical30": 749.99,
-      "historyDays": 33,
+      "historyDays": 34,
       "trackedDays30": 30.0,
       "wasUnseen": true
     },
@@ -550,7 +549,7 @@
       "low30": 1049.99,
       "high30": 1049.99,
       "typical30": 1049.99,
-      "historyDays": 33,
+      "historyDays": 34,
       "trackedDays30": 30.0,
       "wasUnseen": true
     },
@@ -579,7 +578,7 @@
       "low30": 749.99,
       "high30": 759.99,
       "typical30": 749.99,
-      "historyDays": 33,
+      "historyDays": 34,
       "trackedDays30": 30.0
     },
     {
@@ -634,7 +633,7 @@
       "low30": 419.99,
       "high30": 468.99,
       "typical30": 468.99,
-      "historyDays": 33,
+      "historyDays": 34,
       "trackedDays30": 18.9,
       "lowest30": true,
       "wasUnseen": true
@@ -692,7 +691,7 @@
       "low30": 179.99,
       "high30": 199.99,
       "typical30": 179.99,
-      "historyDays": 33,
+      "historyDays": 34,
       "trackedDays30": 22.2,
       "lowest30": true,
       "wasUnseen": true
@@ -807,7 +806,7 @@
       "low30": 249.99,
       "high30": 249.99,
       "typical30": 249.99,
-      "historyDays": 33,
+      "historyDays": 34,
       "trackedDays30": 30.0,
       "wasUnseen": true
     },
@@ -839,7 +838,8 @@
       "high30": 499.99,
       "typical30": 499.99,
       "historyDays": 14,
-      "trackedDays30": 14.0
+      "trackedDays30": 14.0,
+      "lowest30": true
     },
     {
       "id": "asus-24-inch-23-8-viewable-full-hd-1080p-120hz-i-281334",
@@ -868,7 +868,7 @@
       "low30": 79.99,
       "high30": 89.99,
       "typical30": 79.99,
-      "historyDays": 33,
+      "historyDays": 34,
       "trackedDays30": 30.0,
       "lowest30": true,
       "wasUnseen": true
@@ -901,7 +901,9 @@
       "high30": 119.99,
       "typical30": 104.99,
       "historyDays": 14,
-      "trackedDays30": 14.0
+      "trackedDays30": 14.0,
+      "lowest30": true,
+      "wasUnseen": true
     },
     {
       "id": "gigabyte-g27q20-27-superspeed-ips-gaming-monitor-012119",
@@ -960,7 +962,7 @@
       "high30": 1299.99,
       "typical30": 1299.99,
       "historyDays": 12,
-      "trackedDays30": 11.7
+      "trackedDays30": 11.8
     },
     {
       "id": "asus-rog-strix-27-inch-qhd-2k-1440p-240hz-amd-fr-281399",
@@ -1017,7 +1019,7 @@
       "high30": 149.99,
       "typical30": 149.99,
       "historyDays": 8,
-      "trackedDays30": 7.4
+      "trackedDays30": 7.5
     },
     {
       "id": "lg-ultragear-evo-ai-27-inch-dual-mode-5k-165hz-q-026527",
@@ -1067,7 +1069,7 @@
       "high30": 699.99,
       "typical30": 699.99,
       "historyDays": 8,
-      "trackedDays30": 7.6
+      "trackedDays30": 7.7
     },
     {
       "id": "samsung-49-inch-odyssey-oled-g9-qhd-2k-1440p-144-027371",
@@ -1123,7 +1125,7 @@
       "high30": 1099.99,
       "typical30": 699.99,
       "historyDays": 15,
-      "trackedDays30": 14.0
+      "trackedDays30": 14.1
     },
     {
       "id": "samsung-odyssey-27-inch-uhd-4k-240hz-amd-freesyn-027396",
@@ -1151,7 +1153,7 @@
       "high30": 1099.99,
       "typical30": 1099.99,
       "historyDays": 9,
-      "trackedDays30": 8.0
+      "trackedDays30": 8.1
     },
     {
       "id": "msi-27-inch-wqhd-2k-1440p-320hz-ips-amd-freesync-475579",
@@ -1176,7 +1178,7 @@
       "high30": 279.99,
       "typical30": 279.99,
       "historyDays": 11,
-      "trackedDays30": 10.9
+      "trackedDays30": 11.0
     },
     {
       "id": "asrock-pro-series-pro-750b-750-w-atx-3-1-compati-955026",
@@ -1233,8 +1235,8 @@
       "low30": 39.99,
       "high30": 44.99,
       "typical30": 39.99,
-      "historyDays": 33,
-      "trackedDays30": 28.3,
+      "historyDays": 34,
+      "trackedDays30": 28.4,
       "lowest30": true,
       "wasUnseen": true
     },
@@ -1292,7 +1294,7 @@
       "low30": 49.99,
       "high30": 49.99,
       "typical30": 49.99,
-      "historyDays": 33,
+      "historyDays": 34,
       "trackedDays30": 28.0,
       "wasUnseen": true
     },
@@ -1349,7 +1351,7 @@
       "low30": 44.99,
       "high30": 44.99,
       "typical30": 44.99,
-      "historyDays": 33,
+      "historyDays": 34,
       "trackedDays30": 27.5,
       "wasUnseen": true
     },
@@ -1409,7 +1411,7 @@
       "low30": 76.49,
       "high30": 89.99,
       "typical30": 76.49,
-      "historyDays": 33,
+      "historyDays": 34,
       "trackedDays30": 30.0,
       "wasUnseen": true
     },
@@ -1467,7 +1469,7 @@
       "low30": 64.99,
       "high30": 74.99,
       "typical30": 69.99,
-      "historyDays": 33,
+      "historyDays": 34,
       "trackedDays30": 26.1,
       "wasUnseen": true
     },
@@ -1496,7 +1498,7 @@
       "low30": 89.99,
       "high30": 89.99,
       "typical30": 89.99,
-      "historyDays": 33,
+      "historyDays": 34,
       "trackedDays30": 30.0,
       "wasUnseen": true
     },
@@ -1525,7 +1527,7 @@
       "low30": 111.9,
       "high30": 139.9,
       "typical30": 129.9,
-      "historyDays": 33,
+      "historyDays": 34,
       "trackedDays30": 30.0,
       "wasUnseen": true
     },
@@ -1638,7 +1640,7 @@
       "low30": 94.99,
       "high30": 144.99,
       "typical30": 115.76,
-      "historyDays": 33,
+      "historyDays": 34,
       "trackedDays30": 30.0
     },
     {
@@ -1666,7 +1668,7 @@
       "low30": 121.59,
       "high30": 151.99,
       "typical30": 151.99,
-      "historyDays": 33,
+      "historyDays": 34,
       "trackedDays30": 30.0,
       "wasUnseen": true
     },
@@ -1695,7 +1697,7 @@
       "low30": 74.99,
       "high30": 89.99,
       "typical30": 89.99,
-      "historyDays": 33,
+      "historyDays": 34,
       "trackedDays30": 30.0,
       "wasUnseen": true
     },
@@ -1752,7 +1754,7 @@
       "low30": 167.9,
       "high30": 209.9,
       "typical30": 199.9,
-      "historyDays": 33,
+      "historyDays": 34,
       "trackedDays30": 30.0,
       "wasUnseen": true
     },
@@ -1772,8 +1774,8 @@
       "image": "images/denon-avr-x3800h.jpg",
       "imageSource": "product-page",
       "why": "Sold by Denon at $1,399.00 (MSRP $1,799.00). Official sale on a 9.4-ch 8K Atmos receiver with HEOS streaming.",
-      "verifiedAt": "2026-12-15T06:21:02Z",
-      "updatedAt": "2026-12-15T06:21:02Z",
+      "verifiedAt": "2026-12-15T07:21:01Z",
+      "updatedAt": "2026-12-15T07:21:01Z",
       "low30": 1399.0,
       "high30": 1399.0,
       "typical30": 1399.0,
@@ -1803,7 +1805,7 @@
       "low30": 314.99,
       "high30": 327.99,
       "typical30": 327.99,
-      "historyDays": 33,
+      "historyDays": 34,
       "trackedDays30": 30.0,
       "lowest30": true
     },
@@ -1832,7 +1834,7 @@
       "low30": 199.95,
       "high30": 249.95,
       "typical30": 249.95,
-      "historyDays": 33,
+      "historyDays": 34,
       "trackedDays30": 30.0
     },
     {
@@ -1851,8 +1853,8 @@
       "image": "images/denon-avr-x2800h.jpg",
       "imageSource": "product-page",
       "why": "Sold by Denon at $999.00 (MSRP $1,299.00). Official sale on a 7.2-ch 8K Atmos receiver for medium rooms.",
-      "verifiedAt": "2026-12-15T06:21:02Z",
-      "updatedAt": "2026-12-15T06:21:02Z",
+      "verifiedAt": "2026-12-15T07:21:01Z",
+      "updatedAt": "2026-12-15T07:21:01Z",
       "low30": 899.0,
       "high30": 1299.0,
       "typical30": 899.0,
@@ -1882,7 +1884,7 @@
       "low30": 384.99,
       "high30": 396.99,
       "typical30": 396.99,
-      "historyDays": 33,
+      "historyDays": 34,
       "trackedDays30": 30.0,
       "lowest30": true
     },
@@ -1909,7 +1911,7 @@
       "high30": 392.8,
       "typical30": 392.8,
       "historyDays": 25,
-      "trackedDays30": 24.2
+      "trackedDays30": 24.3
     },
     {
       "id": "supersonic-30-bluetooth-2-0-channel-soundbar-sc--000t0",
@@ -1934,7 +1936,7 @@
       "high30": 61.99,
       "typical30": 53.99,
       "historyDays": 7,
-      "trackedDays30": 6.7
+      "trackedDays30": 6.8
     },
     {
       "id": "roku-streambar-se-hd-4k-hdr-stereo-soundbar-328044",
@@ -1962,7 +1964,7 @@
       "high30": 99.99,
       "typical30": 99.99,
       "historyDays": 7,
-      "trackedDays30": 6.7
+      "trackedDays30": 6.8
     },
     {
       "id": "lg-s60t-soundbar-for-tv-with-dolby-audio-3-1-cha-979203",
@@ -2017,7 +2019,7 @@
       "low30": 549.99,
       "high30": 799.99,
       "typical30": 549.99,
-      "historyDays": 33,
+      "historyDays": 34,
       "trackedDays30": 30.0,
       "lowest30": true
     },
@@ -2047,7 +2049,7 @@
       "high30": 199.0,
       "typical30": 199.0,
       "historyDays": 19,
-      "trackedDays30": 10.8
+      "trackedDays30": 10.9
     },
     {
       "id": "bose-smart-soundbar-with-dolby-atmos-and-voice-c-942092",
@@ -2074,7 +2076,7 @@
       "low30": 369.0,
       "high30": 399.0,
       "typical30": 369.0,
-      "historyDays": 33,
+      "historyDays": 34,
       "trackedDays30": 25.0,
       "wasUnseen": true
     },
@@ -2103,7 +2105,7 @@
       "low30": 299.95,
       "high30": 399.95,
       "typical30": 299.95,
-      "historyDays": 33,
+      "historyDays": 34,
       "trackedDays30": 30.0,
       "lowest30": true
     },
@@ -2129,7 +2131,7 @@
       "low30": 299.99,
       "high30": 399.99,
       "typical30": 299.99,
-      "historyDays": 33,
+      "historyDays": 34,
       "trackedDays30": 30.0,
       "lowest30": true
     },
@@ -2183,7 +2185,7 @@
       "low30": 129.99,
       "high30": 169.99,
       "typical30": 129.99,
-      "historyDays": 33,
+      "historyDays": 34,
       "trackedDays30": 30.0
     },
     {
@@ -2209,7 +2211,7 @@
       "high30": 899.0,
       "typical30": 899.0,
       "historyDays": 7,
-      "trackedDays30": 6.7
+      "trackedDays30": 6.8
     },
     {
       "id": "bose-tv-speaker-2nd-gen-compact-bluetooth-soundb-942112",
@@ -2233,7 +2235,7 @@
       "low30": 254.0,
       "high30": 299.0,
       "typical30": 254.0,
-      "historyDays": 33,
+      "historyDays": 34,
       "trackedDays30": 30.0
     },
     {
@@ -2252,8 +2254,8 @@
       "image": "images/denon-home-51.jpg",
       "imageSource": "product-page",
       "why": "Sold by Denon at $1,699.00 (MSRP $1,846.00). Official bundle cut on a wireless Dolby Atmos 5.1 Denon Home system.",
-      "verifiedAt": "2026-12-15T06:21:02Z",
-      "updatedAt": "2026-12-15T06:21:02Z",
+      "verifiedAt": "2026-12-15T07:21:01Z",
+      "updatedAt": "2026-12-15T07:21:01Z",
       "low30": 1515.0,
       "high30": 1699.0,
       "typical30": 1515.0,
@@ -2283,7 +2285,7 @@
       "low30": 202.99,
       "high30": 202.99,
       "typical30": 202.99,
-      "historyDays": 33,
+      "historyDays": 34,
       "trackedDays30": 30.0
     },
     {
@@ -2333,7 +2335,7 @@
       "low30": 64.99,
       "high30": 64.99,
       "typical30": 64.99,
-      "historyDays": 33,
+      "historyDays": 34,
       "trackedDays30": 30.0
     },
     {
@@ -2358,7 +2360,7 @@
       "low30": 249.99,
       "high30": 349.99,
       "typical30": 349.99,
-      "historyDays": 33,
+      "historyDays": 34,
       "trackedDays30": 30.0,
       "lowest30": true
     },
@@ -2468,7 +2470,7 @@
       "low30": 42.99,
       "high30": 44.99,
       "typical30": 44.99,
-      "historyDays": 33,
+      "historyDays": 34,
       "trackedDays30": 7.5
     },
     {
@@ -2493,7 +2495,7 @@
       "low30": 149.99,
       "high30": 179.99,
       "typical30": 149.99,
-      "historyDays": 33,
+      "historyDays": 34,
       "trackedDays30": 30.0,
       "lowest30": true
     },
@@ -2547,7 +2549,7 @@
       "low30": 43.99,
       "high30": 44.99,
       "typical30": 44.99,
-      "historyDays": 33,
+      "historyDays": 34,
       "trackedDays30": 7.5
     },
     {
@@ -2603,7 +2605,7 @@
       "low30": 119.99,
       "high30": 123.99,
       "typical30": 119.99,
-      "historyDays": 33,
+      "historyDays": 34,
       "trackedDays30": 30.0,
       "lowest30": true,
       "wasUnseen": true
@@ -2633,7 +2635,7 @@
       "low30": 227.99,
       "high30": 237.99,
       "typical30": 227.99,
-      "historyDays": 33,
+      "historyDays": 34,
       "trackedDays30": 30.0,
       "lowest30": true
     },
@@ -2797,7 +2799,7 @@
       "low30": 29.99,
       "high30": 29.99,
       "typical30": 29.99,
-      "historyDays": 33,
+      "historyDays": 34,
       "trackedDays30": 30.0
     },
     {
@@ -2906,7 +2908,7 @@
       "low30": 59.99,
       "high30": 59.99,
       "typical30": 59.99,
-      "historyDays": 33,
+      "historyDays": 34,
       "trackedDays30": 30.0,
       "wasUnseen": true
     },
@@ -2966,7 +2968,7 @@
       "low30": 33.96,
       "high30": 39.99,
       "typical30": 35.98,
-      "historyDays": 33,
+      "historyDays": 34,
       "trackedDays30": 30.0,
       "lowest30": true,
       "wasUnseen": true
@@ -2996,7 +2998,7 @@
       "low30": 72.99,
       "high30": 81.99,
       "typical30": 81.98,
-      "historyDays": 33,
+      "historyDays": 34,
       "trackedDays30": 30.0,
       "wasUnseen": true
     },
@@ -3082,7 +3084,7 @@
       "low30": 64.98,
       "high30": 66.99,
       "typical30": 64.98,
-      "historyDays": 33,
+      "historyDays": 34,
       "trackedDays30": 30.0,
       "wasUnseen": true
     },
@@ -3111,7 +3113,7 @@
       "low30": 53.97,
       "high30": 54.94,
       "typical30": 53.97,
-      "historyDays": 33,
+      "historyDays": 34,
       "trackedDays30": 30.0,
       "wasUnseen": true
     },
@@ -3142,7 +3144,7 @@
       "low30": 64.97,
       "high30": 67.98,
       "typical30": 64.97,
-      "historyDays": 33,
+      "historyDays": 34,
       "trackedDays30": 30.0,
       "lowest30": true,
       "wasUnseen": true
@@ -3172,7 +3174,7 @@
       "low30": 49.99,
       "high30": 51.99,
       "typical30": 51.98,
-      "historyDays": 33,
+      "historyDays": 34,
       "trackedDays30": 30.0,
       "wasUnseen": true
     },
@@ -3201,7 +3203,7 @@
       "low30": 37.98,
       "high30": 39.98,
       "typical30": 37.98,
-      "historyDays": 33,
+      "historyDays": 34,
       "trackedDays30": 30.0,
       "wasUnseen": true
     },
@@ -3232,7 +3234,7 @@
       "low30": 58.94,
       "high30": 61.99,
       "typical30": 58.94,
-      "historyDays": 33,
+      "historyDays": 34,
       "trackedDays30": 30.0,
       "wasUnseen": true
     },
@@ -3345,7 +3347,7 @@
       "low30": 42.99,
       "high30": 49.99,
       "typical30": 42.99,
-      "historyDays": 33,
+      "historyDays": 34,
       "trackedDays30": 30.0,
       "wasUnseen": true
     },
@@ -3488,7 +3490,7 @@
       "low30": 189.99,
       "high30": 259.99,
       "typical30": 229.99,
-      "historyDays": 33,
+      "historyDays": 34,
       "trackedDays30": 30.0,
       "lowest30": true,
       "wasUnseen": true
@@ -3549,7 +3551,7 @@
       "high30": 640.99,
       "typical30": 640.99,
       "historyDays": 2,
-      "trackedDays30": 1.2
+      "trackedDays30": 1.3
     },
     {
       "id": "v-color-16gb-2-x-8gb-ddr4-3200-pc4-25600-desktop-012107",
@@ -3573,7 +3575,7 @@
       "low30": 129.99,
       "high30": 129.99,
       "typical30": 129.99,
-      "historyDays": 33,
+      "historyDays": 34,
       "trackedDays30": 30.0,
       "wasUnseen": true
     },
@@ -3602,7 +3604,7 @@
       "low30": 259.99,
       "high30": 329.99,
       "typical30": 279.99,
-      "historyDays": 33,
+      "historyDays": 34,
       "trackedDays30": 30.0
     },
     {
@@ -3631,7 +3633,7 @@
       "high30": 1099.99,
       "typical30": 1099.99,
       "historyDays": 17,
-      "trackedDays30": 16.5,
+      "trackedDays30": 16.6,
       "wasUnseen": true
     },
     {
@@ -3659,7 +3661,7 @@
       "low30": 249.99,
       "high30": 315.99,
       "typical30": 269.99,
-      "historyDays": 33,
+      "historyDays": 34,
       "trackedDays30": 30.0
     },
     {
@@ -3684,7 +3686,7 @@
       "low30": 209.99,
       "high30": 243.99,
       "typical30": 229.99,
-      "historyDays": 33,
+      "historyDays": 34,
       "trackedDays30": 30.0,
       "lowest30": true
     },
@@ -3771,7 +3773,7 @@
       "low30": 279.99,
       "high30": 315.99,
       "typical30": 279.99,
-      "historyDays": 33,
+      "historyDays": 34,
       "trackedDays30": 30.0,
       "lowest30": true
     },
@@ -3859,7 +3861,7 @@
       "low30": 117.99,
       "high30": 149.99,
       "typical30": 149.99,
-      "historyDays": 33,
+      "historyDays": 34,
       "trackedDays30": 21.5,
       "wasUnseen": true
     },
@@ -3888,7 +3890,7 @@
       "low30": 129.99,
       "high30": 164.99,
       "typical30": 164.99,
-      "historyDays": 33,
+      "historyDays": 34,
       "trackedDays30": 30.0,
       "wasUnseen": true
     },
@@ -3918,7 +3920,7 @@
       "high30": 259.99,
       "typical30": 259.99,
       "historyDays": 18,
-      "trackedDays30": 17.3,
+      "trackedDays30": 17.4,
       "wasUnseen": true
     },
     {
@@ -4004,8 +4006,8 @@
       "low30": 267.99,
       "high30": 279.99,
       "typical30": 267.99,
-      "historyDays": 33,
-      "trackedDays30": 28.8,
+      "historyDays": 34,
+      "trackedDays30": 28.9,
       "wasUnseen": true
     },
     {
@@ -4031,7 +4033,7 @@
       "high30": 509.99,
       "typical30": 447.99,
       "historyDays": 22,
-      "trackedDays30": 13.9
+      "trackedDays30": 14.0
     },
     {
       "id": "samsung-ssd-9100-pro-2tb-pcie-5-0-x4-m-2-2280-nv-147903",
@@ -4145,7 +4147,7 @@
       "high30": 369.99,
       "typical30": 369.99,
       "historyDays": 27,
-      "trackedDays30": 26.1,
+      "trackedDays30": 26.2,
       "wasUnseen": true
     },
     {
@@ -4204,7 +4206,7 @@
       "low30": 189.99,
       "high30": 231.99,
       "typical30": 189.99,
-      "historyDays": 33,
+      "historyDays": 34,
       "trackedDays30": 19.9,
       "lowest30": true
     },
@@ -4292,7 +4294,7 @@
       "high30": 349.99,
       "typical30": 349.99,
       "historyDays": 15,
-      "trackedDays30": 14.7,
+      "trackedDays30": 14.8,
       "wasUnseen": true
     },
     {
@@ -4320,7 +4322,7 @@
       "low30": 259.99,
       "high30": 269.99,
       "typical30": 269.99,
-      "historyDays": 33,
+      "historyDays": 34,
       "trackedDays30": 19.2,
       "wasUnseen": true
     },
@@ -4347,7 +4349,7 @@
       "high30": 69.99,
       "typical30": 69.99,
       "historyDays": 1,
-      "trackedDays30": 0.0
+      "trackedDays30": 0.1
     },
     {
       "id": "kingspec-oneboom-x500-1tb-m-2-2280-pcie-5-0-nvme-971003",
@@ -4376,7 +4378,7 @@
       "low30": 184.99,
       "high30": 209.99,
       "typical30": 189.99,
-      "historyDays": 33,
+      "historyDays": 34,
       "trackedDays30": 30.0,
       "lowest30": true
     },
@@ -4432,7 +4434,7 @@
       "low30": 149.99,
       "high30": 169.99,
       "typical30": 159.99,
-      "historyDays": 33,
+      "historyDays": 34,
       "trackedDays30": 30.0,
       "wasUnseen": true
     },
@@ -4490,7 +4492,7 @@
       "low30": 159.99,
       "high30": 189.99,
       "typical30": 181.99,
-      "historyDays": 33,
+      "historyDays": 34,
       "trackedDays30": 30.0
     },
     {
@@ -4518,7 +4520,7 @@
       "low30": 469.0,
       "high30": 479.99,
       "typical30": 469.0,
-      "historyDays": 33,
+      "historyDays": 34,
       "trackedDays30": 30.0,
       "lowest30": true
     },
@@ -4548,7 +4550,7 @@
       "high30": 709.99,
       "typical30": 709.99,
       "historyDays": 24,
-      "trackedDays30": 23.7
+      "trackedDays30": 23.8
     },
     {
       "id": "gigastone-game-pro-1tb-ssd-sata-iii-6gb-s-3d-nan--00035",
@@ -4575,7 +4577,7 @@
       "low30": 139.99,
       "high30": 139.99,
       "typical30": 139.99,
-      "historyDays": 33,
+      "historyDays": 34,
       "trackedDays30": 30.0
     },
     {
@@ -4603,7 +4605,7 @@
       "low30": 2749.99,
       "high30": 3519.99,
       "typical30": 3519.99,
-      "historyDays": 33,
+      "historyDays": 34,
       "trackedDays30": 30.0
     },
     {
@@ -4658,7 +4660,7 @@
       "high30": 1540.99,
       "typical30": 1540.99,
       "historyDays": 12,
-      "trackedDays30": 11.5
+      "trackedDays30": 11.6
     },
     {
       "id": "abs-cyclone-aqua-prebuilt-gaming-pc-windows-11-i-360950",
@@ -4716,7 +4718,9 @@
       "high30": 1299.99,
       "typical30": 1249.99,
       "historyDays": 14,
-      "trackedDays30": 14.0
+      "trackedDays30": 14.0,
+      "lowest30": true,
+      "wasUnseen": true
     },
     {
       "id": "clx-set-gaming-desktop-amd-ryzen-5-8400f-4-2ghz--00320",
@@ -4740,7 +4744,7 @@
       "low30": 1979.99,
       "high30": 2301.99,
       "typical30": 2139.99,
-      "historyDays": 33,
+      "historyDays": 34,
       "trackedDays30": 30.0,
       "lowest30": true,
       "wasUnseen": true
@@ -4767,7 +4771,7 @@
       "low30": 1919.99,
       "high30": 2205.99,
       "typical30": 2059.99,
-      "historyDays": 33,
+      "historyDays": 34,
       "trackedDays30": 30.0,
       "lowest30": true,
       "wasUnseen": true
@@ -4797,7 +4801,7 @@
       "low30": 1849.99,
       "high30": 1999.99,
       "typical30": 1849.99,
-      "historyDays": 33,
+      "historyDays": 34,
       "trackedDays30": 30.0,
       "lowest30": true,
       "wasUnseen": true
@@ -4849,7 +4853,7 @@
       "low30": 2809.99,
       "high30": 3468.99,
       "typical30": 3009.99,
-      "historyDays": 33,
+      "historyDays": 34,
       "trackedDays30": 30.0,
       "lowest30": true
     },
@@ -4879,7 +4883,7 @@
       "high30": 2049.99,
       "typical30": 2049.99,
       "historyDays": 1,
-      "trackedDays30": 0.0
+      "trackedDays30": 0.1
     },
     {
       "id": "abs-kaze-ii-mini-aqua-prebuilt-gaming-pc-windows-362063",
@@ -4907,7 +4911,7 @@
       "high30": 1899.99,
       "typical30": 1899.99,
       "historyDays": 14,
-      "trackedDays30": 13.3
+      "trackedDays30": 13.4
     },
     {
       "id": "ibuypower-element-gaming-pc-desktop-computer-amd--00k26",
@@ -4992,7 +4996,7 @@
       "low30": 899.99,
       "high30": 1199.99,
       "typical30": 899.99,
-      "historyDays": 33,
+      "historyDays": 34,
       "trackedDays30": 30.0
     },
     {
@@ -5048,7 +5052,7 @@
       "low30": 1999.0,
       "high30": 1999.0,
       "typical30": 1999.0,
-      "historyDays": 33,
+      "historyDays": 34,
       "trackedDays30": 30.0,
       "wasUnseen": true
     },
@@ -5077,7 +5081,7 @@
       "low30": 1199.99,
       "high30": 1219.99,
       "typical30": 1199.99,
-      "historyDays": 33,
+      "historyDays": 34,
       "trackedDays30": 30.0,
       "wasUnseen": true
     },
@@ -5165,7 +5169,7 @@
       "low30": 1299.99,
       "high30": 1599.99,
       "typical30": 1499.99,
-      "historyDays": 33,
+      "historyDays": 34,
       "trackedDays30": 30.0
     },
     {
@@ -5193,7 +5197,7 @@
       "low30": 89.99,
       "high30": 89.99,
       "typical30": 89.99,
-      "historyDays": 33,
+      "historyDays": 34,
       "trackedDays30": 16.6,
       "wasUnseen": true
     },
@@ -5251,7 +5255,7 @@
       "low30": 289.99,
       "high30": 399.99,
       "typical30": 329.99,
-      "historyDays": 33,
+      "historyDays": 34,
       "trackedDays30": 17.9,
       "lowest30": true
     },
@@ -5422,7 +5426,7 @@
       "low30": 139.99,
       "high30": 169.99,
       "typical30": 139.99,
-      "historyDays": 33,
+      "historyDays": 34,
       "trackedDays30": 30.0,
       "wasUnseen": true
     },
@@ -5479,7 +5483,7 @@
       "low30": 139.0,
       "high30": 169.99,
       "typical30": 169.99,
-      "historyDays": 33,
+      "historyDays": 34,
       "trackedDays30": 30.0,
       "wasUnseen": true
     },
@@ -5508,7 +5512,7 @@
       "low30": 84.99,
       "high30": 99.99,
       "typical30": 99.99,
-      "historyDays": 33,
+      "historyDays": 34,
       "trackedDays30": 30.0,
       "wasUnseen": true
     },
@@ -5593,7 +5597,7 @@
       "low30": 349.99,
       "high30": 399.99,
       "typical30": 399.99,
-      "historyDays": 33,
+      "historyDays": 34,
       "trackedDays30": 30.0,
       "wasUnseen": true
     },
@@ -5622,7 +5626,7 @@
       "low30": 179.99,
       "high30": 189.99,
       "typical30": 179.99,
-      "historyDays": 33,
+      "historyDays": 34,
       "trackedDays30": 30.0,
       "lowest30": true,
       "wasUnseen": true
@@ -5652,7 +5656,7 @@
       "low30": 109.99,
       "high30": 144.99,
       "typical30": 109.99,
-      "historyDays": 33,
+      "historyDays": 34,
       "trackedDays30": 30.0,
       "wasUnseen": true
     },
@@ -5708,7 +5712,7 @@
       "low30": 99.99,
       "high30": 124.99,
       "typical30": 99.99,
-      "historyDays": 33,
+      "historyDays": 34,
       "trackedDays30": 30.0
     },
     {
@@ -5736,7 +5740,7 @@
       "low30": 79.99,
       "high30": 114.99,
       "typical30": 114.99,
-      "historyDays": 33,
+      "historyDays": 34,
       "trackedDays30": 30.0
     },
     {
@@ -5893,7 +5897,7 @@
       "low30": 1029.99,
       "high30": 1199.99,
       "typical30": 1049.99,
-      "historyDays": 33,
+      "historyDays": 34,
       "trackedDays30": 30.0,
       "wasUnseen": true
     },
@@ -5920,7 +5924,7 @@
       "high30": 1429.99,
       "typical30": 1399.99,
       "historyDays": 24,
-      "trackedDays30": 23.7,
+      "trackedDays30": 23.8,
       "lowest30": true,
       "wasUnseen": true
     },
@@ -5949,7 +5953,7 @@
       "high30": 1949.99,
       "typical30": 1699.99,
       "historyDays": 15,
-      "trackedDays30": 14.7,
+      "trackedDays30": 14.8,
       "lowest30": true,
       "wasUnseen": true
     },
@@ -6030,7 +6034,7 @@
       "high30": 2999.0,
       "typical30": 2999.0,
       "historyDays": 12,
-      "trackedDays30": 11.5
+      "trackedDays30": 11.6
     },
     {
       "id": "acer-nitro-v-16s-16-gaming-laptop-intel-core-7-2--064p0",
@@ -6054,7 +6058,7 @@
       "low30": 1499.99,
       "high30": 1699.99,
       "typical30": 1599.99,
-      "historyDays": 33,
+      "historyDays": 34,
       "trackedDays30": 30.0,
       "wasUnseen": true
     },
@@ -6162,7 +6166,7 @@
       "high30": 2599.99,
       "typical30": 2599.99,
       "historyDays": 12,
-      "trackedDays30": 11.2
+      "trackedDays30": 11.3
     },
     {
       "id": "aorus-17-series-17-3-gaming-laptop-intel-core-ul-725227",
@@ -6187,7 +6191,7 @@
       "high30": 1959.99,
       "typical30": 1699.99,
       "historyDays": 12,
-      "trackedDays30": 11.8
+      "trackedDays30": 11.9
     },
     {
       "id": "lenovo-legion-5-15iax10-83f0001rus-15-1-gaming-n--1d5t4",
@@ -6237,7 +6241,7 @@
       "high30": 3006.99,
       "typical30": 3006.99,
       "historyDays": 9,
-      "trackedDays30": 8.4
+      "trackedDays30": 8.5
     },
     {
       "id": "asus-rog-zephyrus-duo-16-gaming-laptop-intel-cor-236763",
@@ -6436,7 +6440,7 @@
       "low30": 349.99,
       "high30": 439.99,
       "typical30": 409.99,
-      "historyDays": 33,
+      "historyDays": 34,
       "trackedDays30": 30.0,
       "wasUnseen": true
     },
@@ -6495,7 +6499,7 @@
       "low30": 89.99,
       "high30": 89.99,
       "typical30": 89.99,
-      "historyDays": 33,
+      "historyDays": 34,
       "trackedDays30": 30.0,
       "wasUnseen": true
     },
@@ -6524,7 +6528,7 @@
       "low30": 169.97,
       "high30": 208.41,
       "typical30": 169.99,
-      "historyDays": 33,
+      "historyDays": 34,
       "trackedDays30": 30.0,
       "wasUnseen": true
     },
@@ -6610,7 +6614,7 @@
       "low30": 276.54,
       "high30": 299.99,
       "typical30": 276.56,
-      "historyDays": 33,
+      "historyDays": 34,
       "trackedDays30": 30.0,
       "wasUnseen": true
     },
@@ -6639,7 +6643,7 @@
       "low30": 119.97,
       "high30": 134.99,
       "typical30": 134.99,
-      "historyDays": 33,
+      "historyDays": 34,
       "trackedDays30": 30.0
     },
     {
@@ -6667,7 +6671,7 @@
       "low30": 509.97,
       "high30": 539.99,
       "typical30": 539.99,
-      "historyDays": 33,
+      "historyDays": 34,
       "trackedDays30": 30.0,
       "wasUnseen": true
     },
@@ -6696,7 +6700,7 @@
       "low30": 94.97,
       "high30": 104.0,
       "typical30": 104.0,
-      "historyDays": 33,
+      "historyDays": 34,
       "trackedDays30": 30.0
     },
     {
@@ -6753,7 +6757,7 @@
       "low30": 152.99,
       "high30": 161.1,
       "typical30": 152.99,
-      "historyDays": 33,
+      "historyDays": 34,
       "trackedDays30": 30.0,
       "lowest30": true,
       "wasUnseen": true
@@ -6783,7 +6787,7 @@
       "low30": 639.99,
       "high30": 639.99,
       "typical30": 639.99,
-      "historyDays": 33,
+      "historyDays": 34,
       "trackedDays30": 30.0,
       "wasUnseen": true
     },
@@ -6841,7 +6845,7 @@
       "low30": 469.97,
       "high30": 469.99,
       "typical30": 469.99,
-      "historyDays": 33,
+      "historyDays": 34,
       "trackedDays30": 30.0
     },
     {
@@ -7162,7 +7166,7 @@
       "low30": 959.99,
       "high30": 959.99,
       "typical30": 959.99,
-      "historyDays": 33,
+      "historyDays": 34,
       "trackedDays30": 30.0
     },
     {
@@ -7240,7 +7244,7 @@
       "high30": 2299.99,
       "typical30": 2299.99,
       "historyDays": 25,
-      "trackedDays30": 24.3,
+      "trackedDays30": 24.4,
       "lowest30": true
     },
     {
@@ -7266,7 +7270,7 @@
       "high30": 2708.99,
       "typical30": 2708.99,
       "historyDays": 24,
-      "trackedDays30": 23.6,
+      "trackedDays30": 23.7,
       "lowest30": true
     },
     {
@@ -7317,7 +7321,7 @@
       "high30": 655.99,
       "typical30": 654.99,
       "historyDays": 13,
-      "trackedDays30": 12.1
+      "trackedDays30": 12.2
     },
     {
       "id": "samsung-galaxy-z-flip8-sm-f776u-512-gb-smartphon--01wb1",
@@ -7341,7 +7345,7 @@
       "low30": 1399.99,
       "high30": 1399.99,
       "typical30": 1399.99,
-      "historyDays": 33,
+      "historyDays": 34,
       "trackedDays30": 30.0
     },
     {
@@ -7631,7 +7635,7 @@
       "high30": 29.99,
       "typical30": 29.99,
       "historyDays": 12,
-      "trackedDays30": 11.8
+      "trackedDays30": 11.9
     },
     {
       "id": "akko-wireless-gaming-mouse-ragdoll-cat-2-4g-ghz--00054",
@@ -7739,7 +7743,7 @@
       "low30": 29.99,
       "high30": 49.99,
       "typical30": 39.99,
-      "historyDays": 33,
+      "historyDays": 34,
       "trackedDays30": 26.3
     },
     {
@@ -7796,7 +7800,7 @@
       "low30": 32.0,
       "high30": 32.0,
       "typical30": 32.0,
-      "historyDays": 33,
+      "historyDays": 34,
       "trackedDays30": 30.0,
       "wasUnseen": true
     },
@@ -7826,7 +7830,7 @@
       "high30": 114.99,
       "typical30": 86.99,
       "historyDays": 16,
-      "trackedDays30": 15.7
+      "trackedDays30": 15.8
     },
     {
       "id": "steelseries-aerox-5-lightweight-1800cpi-wired-rg--000n5",
@@ -7853,7 +7857,7 @@
       "low30": 90.99,
       "high30": 92.99,
       "typical30": 90.99,
-      "historyDays": 33,
+      "historyDays": 34,
       "trackedDays30": 30.0,
       "lowest30": true
     },
@@ -7941,7 +7945,7 @@
       "high30": 229.99,
       "typical30": 199.99,
       "historyDays": 19,
-      "trackedDays30": 18.5,
+      "trackedDays30": 18.6,
       "wasUnseen": true
     },
     {
@@ -8087,7 +8091,7 @@
       "low30": 119.0,
       "high30": 149.99,
       "typical30": 129.99,
-      "historyDays": 33,
+      "historyDays": 34,
       "trackedDays30": 30.0,
       "lowest30": true
     },
@@ -8117,7 +8121,7 @@
       "high30": 51.99,
       "typical30": 44.99,
       "historyDays": 27,
-      "trackedDays30": 21.2,
+      "trackedDays30": 21.3,
       "wasUnseen": true
     },
     {
@@ -8145,7 +8149,7 @@
       "low30": 159.99,
       "high30": 199.99,
       "typical30": 199.99,
-      "historyDays": 33,
+      "historyDays": 34,
       "trackedDays30": 30.0
     },
     {
@@ -8172,7 +8176,7 @@
       "low30": 79.99,
       "high30": 109.99,
       "typical30": 109.99,
-      "historyDays": 33,
+      "historyDays": 34,
       "trackedDays30": 30.0
     },
     {
@@ -8199,7 +8203,7 @@
       "low30": 79.99,
       "high30": 109.99,
       "typical30": 109.99,
-      "historyDays": 33,
+      "historyDays": 34,
       "trackedDays30": 30.0
     },
     {
@@ -8361,7 +8365,7 @@
       "high30": 79.99,
       "typical30": 59.99,
       "historyDays": 29,
-      "trackedDays30": 28.8
+      "trackedDays30": 28.9
     },
     {
       "id": "steelseries-arctis-nova-3-wireless-gaming-headse-249307",
@@ -8385,7 +8389,7 @@
       "low30": 109.99,
       "high30": 109.99,
       "typical30": 109.99,
-      "historyDays": 33,
+      "historyDays": 34,
       "trackedDays30": 30.0
     },
     {
@@ -8410,7 +8414,7 @@
       "low30": 179.99,
       "high30": 179.99,
       "typical30": 179.99,
-      "historyDays": 33,
+      "historyDays": 34,
       "trackedDays30": 30.0
     },
     {
@@ -8467,7 +8471,7 @@
       "high30": 119.99,
       "typical30": 119.99,
       "historyDays": 10,
-      "trackedDays30": 9.4
+      "trackedDays30": 9.5
     },
     {
       "id": "beyerdynamic-aventho-100-wireless-on-ear-headpho-380084",
@@ -8492,7 +8496,7 @@
       "high30": 139.99,
       "typical30": 139.99,
       "historyDays": 14,
-      "trackedDays30": 13.8
+      "trackedDays30": 13.9
     },
     {
       "id": "beyerdynamic-aventho-y-wireless-headphones-90-ho-380101",
@@ -8568,7 +8572,7 @@
       "low30": 83.99,
       "high30": 84.99,
       "typical30": 84.99,
-      "historyDays": 33,
+      "historyDays": 34,
       "trackedDays30": 30.0,
       "lowest30": true,
       "wasUnseen": true
@@ -8595,7 +8599,7 @@
       "low30": 47.99,
       "high30": 47.99,
       "typical30": 47.99,
-      "historyDays": 33,
+      "historyDays": 34,
       "trackedDays30": 30.0
     },
     {
@@ -8620,7 +8624,7 @@
       "low30": 26.99,
       "high30": 26.99,
       "typical30": 26.99,
-      "historyDays": 33,
+      "historyDays": 34,
       "trackedDays30": 30.0
     },
     {
@@ -8645,7 +8649,7 @@
       "low30": 38.99,
       "high30": 38.99,
       "typical30": 38.99,
-      "historyDays": 33,
+      "historyDays": 34,
       "trackedDays30": 30.0
     },
     {
@@ -8827,7 +8831,7 @@
       "high30": 49.99,
       "typical30": 49.99,
       "historyDays": 24,
-      "trackedDays30": 23.7
+      "trackedDays30": 23.8
     },
     {
       "id": "jlab-studio-2-wired-headphones-black-487092",
@@ -8851,7 +8855,7 @@
       "low30": 28.99,
       "high30": 28.99,
       "typical30": 28.99,
-      "historyDays": 33,
+      "historyDays": 34,
       "trackedDays30": 24.5
     },
     {
@@ -8902,7 +8906,7 @@
       "high30": 29.99,
       "typical30": 29.99,
       "historyDays": 8,
-      "trackedDays30": 7.8
+      "trackedDays30": 7.9
     },
     {
       "id": "maxell-bass-13-wireless-headphone-with-mic-black--004x4",
@@ -8927,7 +8931,7 @@
       "high30": 32.99,
       "typical30": 32.99,
       "historyDays": 8,
-      "trackedDays30": 7.8
+      "trackedDays30": 7.9
     },
     {
       "id": "morpheus-360-bluetooth-headphones-wireless-headp--00004",
@@ -8983,7 +8987,7 @@
       "high30": 39.99,
       "typical30": 39.99,
       "historyDays": 9,
-      "trackedDays30": 5.2
+      "trackedDays30": 5.3
     },
     {
       "id": "nank-ultra-clip-on-earbuds-wireless-bluetooth-5--02ds5",
@@ -9169,7 +9173,7 @@
       "low30": 119.0,
       "high30": 179.0,
       "typical30": 129.0,
-      "historyDays": 33,
+      "historyDays": 34,
       "trackedDays30": 30.0,
       "lowest30": true
     },
@@ -9198,7 +9202,7 @@
       "low30": 119.0,
       "high30": 179.0,
       "typical30": 129.0,
-      "historyDays": 33,
+      "historyDays": 34,
       "trackedDays30": 30.0,
       "lowest30": true
     },
@@ -9331,7 +9335,7 @@
       "low30": 229.0,
       "high30": 299.0,
       "typical30": 229.0,
-      "historyDays": 33,
+      "historyDays": 34,
       "trackedDays30": 30.0,
       "lowest30": true
     },
@@ -9358,7 +9362,7 @@
       "high30": 30.99,
       "typical30": 30.99,
       "historyDays": 4,
-      "trackedDays30": 3.5
+      "trackedDays30": 3.6
     },
     {
       "id": "jlab-epic-pods-anc-adaptive-anc-dual-driver-true-487116",
@@ -9382,7 +9386,7 @@
       "low30": 83.99,
       "high30": 104.99,
       "typical30": 104.99,
-      "historyDays": 33,
+      "historyDays": 34,
       "trackedDays30": 30.0,
       "lowest30": true
     },
@@ -9408,7 +9412,7 @@
       "low30": 85.99,
       "high30": 104.99,
       "typical30": 104.99,
-      "historyDays": 33,
+      "historyDays": 34,
       "trackedDays30": 30.0,
       "lowest30": true
     },
@@ -9434,7 +9438,7 @@
       "low30": 65.99,
       "high30": 74.99,
       "typical30": 74.99,
-      "historyDays": 33,
+      "historyDays": 34,
       "trackedDays30": 30.0,
       "lowest30": true
     },
@@ -9460,7 +9464,7 @@
       "low30": 60.99,
       "high30": 64.99,
       "typical30": 64.99,
-      "historyDays": 33,
+      "historyDays": 34,
       "trackedDays30": 30.0,
       "lowest30": true
     },
@@ -9486,7 +9490,7 @@
       "low30": 192.99,
       "high30": 192.99,
       "typical30": 192.99,
-      "historyDays": 33,
+      "historyDays": 34,
       "trackedDays30": 30.0
     },
     {
@@ -9511,7 +9515,7 @@
       "low30": 36.99,
       "high30": 36.99,
       "typical30": 36.99,
-      "historyDays": 33,
+      "historyDays": 34,
       "trackedDays30": 30.0
     },
     {
@@ -9536,7 +9540,7 @@
       "low30": 149.99,
       "high30": 179.99,
       "typical30": 149.99,
-      "historyDays": 33,
+      "historyDays": 34,
       "trackedDays30": 30.0,
       "lowest30": true,
       "wasUnseen": true
@@ -9593,7 +9597,7 @@
       "low30": 59.99,
       "high30": 79.99,
       "typical30": 59.99,
-      "historyDays": 33,
+      "historyDays": 34,
       "trackedDays30": 30.0,
       "lowest30": true,
       "wasUnseen": true
@@ -9624,7 +9628,7 @@
       "high30": 79.99,
       "typical30": 59.99,
       "historyDays": 18,
-      "trackedDays30": 17.8,
+      "trackedDays30": 17.9,
       "lowest30": true,
       "wasUnseen": true
     },
@@ -9682,7 +9686,7 @@
       "low30": 99.0,
       "high30": 99.0,
       "typical30": 99.0,
-      "historyDays": 33,
+      "historyDays": 34,
       "trackedDays30": 30.0,
       "wasUnseen": true
     },
@@ -9711,7 +9715,7 @@
       "low30": 99.69,
       "high30": 109.99,
       "typical30": 99.99,
-      "historyDays": 33,
+      "historyDays": 34,
       "trackedDays30": 30.0,
       "lowest30": true,
       "wasUnseen": true
@@ -9763,7 +9767,7 @@
       "low30": 179.0,
       "high30": 269.0,
       "typical30": 179.0,
-      "historyDays": 33,
+      "historyDays": 34,
       "trackedDays30": 30.0,
       "lowest30": true
     },
@@ -9789,7 +9793,7 @@
       "low30": 279.0,
       "high30": 399.0,
       "typical30": 279.0,
-      "historyDays": 33,
+      "historyDays": 34,
       "trackedDays30": 30.0,
       "lowest30": true
     },
@@ -9841,7 +9845,7 @@
       "low30": 99.99,
       "high30": 149.99,
       "typical30": 99.99,
-      "historyDays": 33,
+      "historyDays": 34,
       "trackedDays30": 30.0
     },
     {
@@ -9866,7 +9870,7 @@
       "low30": 99.99,
       "high30": 149.99,
       "typical30": 99.99,
-      "historyDays": 33,
+      "historyDays": 34,
       "trackedDays30": 30.0
     },
     {
@@ -9891,7 +9895,7 @@
       "low30": 99.99,
       "high30": 149.99,
       "typical30": 99.99,
-      "historyDays": 33,
+      "historyDays": 34,
       "trackedDays30": 30.0
     },
     {
@@ -9917,7 +9921,8 @@
       "high30": 149.99,
       "typical30": 109.99,
       "historyDays": 14,
-      "trackedDays30": 14.0
+      "trackedDays30": 14.0,
+      "lowest30": true
     },
     {
       "id": "ultimate-ears-epicboom-wireless-bluetooth-speake-121272",
@@ -9941,7 +9946,7 @@
       "low30": 249.99,
       "high30": 279.99,
       "typical30": 279.99,
-      "historyDays": 33,
+      "historyDays": 34,
       "trackedDays30": 17.3,
       "lowest30": true,
       "wasUnseen": true
@@ -9969,7 +9974,7 @@
       "high30": 189.99,
       "typical30": 189.99,
       "historyDays": 23,
-      "trackedDays30": 22.5,
+      "trackedDays30": 22.6,
       "lowest30": true
     },
     {
@@ -10045,7 +10050,7 @@
       "high30": 39.99,
       "typical30": 39.99,
       "historyDays": 12,
-      "trackedDays30": 11.0
+      "trackedDays30": 11.1
     },
     {
       "id": "razer-wolverine-v3-pro-wireless-gaming-controlle--00037",
@@ -10073,7 +10078,7 @@
       "high30": 199.99,
       "typical30": 146.99,
       "historyDays": 12,
-      "trackedDays30": 11.9
+      "trackedDays30": 12.0
     },
     {
       "id": "razer-kishi-v3-pro-pc-game-controller-rz06-05460-153398",
@@ -10098,7 +10103,7 @@
       "high30": 149.99,
       "typical30": 149.99,
       "historyDays": 9,
-      "trackedDays30": 8.4
+      "trackedDays30": 8.5
     },
     {
       "id": "logitech-f310-wired-gamepad-controller-console-l-104402",
@@ -10259,7 +10264,7 @@
       "low30": 54.99,
       "high30": 74.99,
       "typical30": 54.99,
-      "historyDays": 33,
+      "historyDays": 34,
       "trackedDays30": 30.0
     },
     {
@@ -10288,7 +10293,7 @@
       "high30": 84.99,
       "typical30": 64.99,
       "historyDays": 26,
-      "trackedDays30": 25.3
+      "trackedDays30": 25.4
     },
     {
       "id": "ps5-dualsense-wireless-controller-remix-green-fo--000r6",
@@ -10343,7 +10348,7 @@
       "low30": 59.99,
       "high30": 79.99,
       "typical30": 59.99,
-      "historyDays": 33,
+      "historyDays": 34,
       "trackedDays30": 30.0
     },
     {
@@ -10371,7 +10376,7 @@
       "low30": 59.99,
       "high30": 79.99,
       "typical30": 59.99,
-      "historyDays": 33,
+      "historyDays": 34,
       "trackedDays30": 30.0
     },
     {
@@ -10427,7 +10432,7 @@
       "low30": 49.99,
       "high30": 49.99,
       "typical30": 49.99,
-      "historyDays": 33,
+      "historyDays": 34,
       "trackedDays30": 30.0
     },
     {
@@ -10454,7 +10459,7 @@
       "low30": 132.99,
       "high30": 146.99,
       "typical30": 132.99,
-      "historyDays": 33,
+      "historyDays": 34,
       "trackedDays30": 30.0,
       "lowest30": true
     },
@@ -10481,7 +10486,7 @@
       "high30": 100.99,
       "typical30": 100.99,
       "historyDays": 9,
-      "trackedDays30": 8.3
+      "trackedDays30": 8.4
     },
     {
       "id": "hori-nintendo-switch-split-pad-compact-ergonomic-097036",
@@ -10556,7 +10561,7 @@
       "high30": 219.99,
       "typical30": 219.99,
       "historyDays": 3,
-      "trackedDays30": 2.6
+      "trackedDays30": 2.7
     },
     {
       "id": "razer-raiju-v3-pro-wireless-playstation-controll-957022",
@@ -10686,7 +10691,7 @@
       "high30": 149.99,
       "typical30": 149.99,
       "historyDays": 5,
-      "trackedDays30": 4.6
+      "trackedDays30": 4.7
     },
     {
       "id": "creative-labs-live-cam-sync-2k-webcam--000d3",
@@ -10713,7 +10718,7 @@
       "low30": 39.99,
       "high30": 44.99,
       "typical30": 39.99,
-      "historyDays": 33,
+      "historyDays": 34,
       "trackedDays30": 30.0,
       "wasUnseen": true
     },
@@ -10822,7 +10827,7 @@
       "low30": 41.99,
       "high30": 44.99,
       "typical30": 41.99,
-      "historyDays": 33,
+      "historyDays": 34,
       "trackedDays30": 30.0
     },
     {
@@ -10847,7 +10852,7 @@
       "low30": 78.99,
       "high30": 83.99,
       "typical30": 83.99,
-      "historyDays": 33,
+      "historyDays": 34,
       "trackedDays30": 30.0,
       "lowest30": true
     },
@@ -10901,7 +10906,7 @@
       "low30": 151.99,
       "high30": 151.99,
       "typical30": 151.99,
-      "historyDays": 33,
+      "historyDays": 34,
       "trackedDays30": 30.0
     },
     {
@@ -10926,7 +10931,7 @@
       "low30": 95.99,
       "high30": 96.99,
       "typical30": 96.99,
-      "historyDays": 33,
+      "historyDays": 34,
       "trackedDays30": 30.0
     },
     {
@@ -10951,7 +10956,7 @@
       "low30": 68.99,
       "high30": 68.99,
       "typical30": 68.99,
-      "historyDays": 33,
+      "historyDays": 34,
       "trackedDays30": 30.0
     },
     {
@@ -11005,7 +11010,7 @@
       "high30": 89.99,
       "typical30": 86.99,
       "historyDays": 12,
-      "trackedDays30": 11.7
+      "trackedDays30": 11.8
     },
     {
       "id": "panasonic-lavalier-wx-sm410-rugged-wired-electre--00038",
@@ -11201,7 +11206,7 @@
       "low30": 56.99,
       "high30": 56.99,
       "typical30": 56.99,
-      "historyDays": 33,
+      "historyDays": 34,
       "trackedDays30": 30.0
     },
     {
@@ -11226,7 +11231,7 @@
       "low30": 90.99,
       "high30": 90.99,
       "typical30": 90.99,
-      "historyDays": 33,
+      "historyDays": 34,
       "trackedDays30": 30.0
     },
     {
@@ -11251,7 +11256,7 @@
       "low30": 29.99,
       "high30": 29.99,
       "typical30": 29.99,
-      "historyDays": 33,
+      "historyDays": 34,
       "trackedDays30": 30.0
     },
     {
@@ -11276,7 +11281,7 @@
       "low30": 360.99,
       "high30": 360.99,
       "typical30": 360.99,
-      "historyDays": 33,
+      "historyDays": 34,
       "trackedDays30": 30.0
     },
     {
@@ -11405,7 +11410,7 @@
       "high30": 699.0,
       "typical30": 699.0,
       "historyDays": 2,
-      "trackedDays30": 1.4
+      "trackedDays30": 1.5
     },
     {
       "id": "adesso-xtream-m3-usb-omnidirectional-table-top-c--00001",
@@ -11430,7 +11435,7 @@
       "high30": 49.99,
       "typical30": 49.99,
       "historyDays": 2,
-      "trackedDays30": 1.4
+      "trackedDays30": 1.5
     },
     {
       "id": "logitech-rally-mic-pod-2-graphite-229-66-ft-90-h--00068",
@@ -11455,7 +11460,7 @@
       "high30": 699.0,
       "typical30": 699.0,
       "historyDays": 24,
-      "trackedDays30": 19.5
+      "trackedDays30": 19.6
     },
     {
       "id": "tripp-lite-series-ngi-s08c2p8-4-ethernet-switch--004h4",
@@ -11592,7 +11597,7 @@
       "high30": 79.99,
       "typical30": 79.99,
       "historyDays": 2,
-      "trackedDays30": 1.0
+      "trackedDays30": 1.1
     },
     {
       "id": "netgear-wax610w-dual-band-wi-fi-6-ieee-802-11-a--00185",
@@ -11617,7 +11622,7 @@
       "high30": 219.99,
       "typical30": 219.99,
       "historyDays": 12,
-      "trackedDays30": 11.4
+      "trackedDays30": 11.5
     },
     {
       "id": "tp-link-archer-ax55-wifi-6-ax3000-smart-wifi-rou-704603",
@@ -11644,7 +11649,7 @@
       "low30": 71.19,
       "high30": 99.99,
       "typical30": 89.99,
-      "historyDays": 33,
+      "historyDays": 34,
       "trackedDays30": 30.0
     },
     {
@@ -11727,7 +11732,7 @@
       "low30": 51.99,
       "high30": 89.99,
       "typical30": 51.99,
-      "historyDays": 33,
+      "historyDays": 34,
       "trackedDays30": 30.0
     },
     {
@@ -11838,7 +11843,7 @@
       "high30": 179.99,
       "typical30": 179.99,
       "historyDays": 12,
-      "trackedDays30": 11.4
+      "trackedDays30": 11.5
     },
     {
       "id": "wavlink-ax5400-usb-wifi-6e-adapter-for-desktop-p-932007",
@@ -11862,7 +11867,7 @@
       "low30": 39.94,
       "high30": 44.99,
       "typical30": 44.99,
-      "historyDays": 33,
+      "historyDays": 34,
       "trackedDays30": 30.0,
       "wasUnseen": true
     },
@@ -11888,7 +11893,7 @@
       "low30": 194.69,
       "high30": 249.99,
       "typical30": 249.99,
-      "historyDays": 33,
+      "historyDays": 34,
       "trackedDays30": 30.0
     },
     {
@@ -11991,7 +11996,7 @@
       "low30": 104.49,
       "high30": 129.99,
       "typical30": 129.99,
-      "historyDays": 33,
+      "historyDays": 34,
       "trackedDays30": 30.0
     },
     {
@@ -12184,7 +12189,7 @@
       "low30": 24.99,
       "high30": 24.99,
       "typical30": 24.99,
-      "historyDays": 33,
+      "historyDays": 34,
       "trackedDays30": 30.0,
       "wasUnseen": true
     },
@@ -12215,7 +12220,7 @@
       "low30": 56.99,
       "high30": 59.99,
       "typical30": 59.99,
-      "historyDays": 33,
+      "historyDays": 34,
       "trackedDays30": 30.0,
       "wasUnseen": true
     },
@@ -12244,7 +12249,7 @@
       "low30": 16.99,
       "high30": 17.99,
       "typical30": 17.99,
-      "historyDays": 33,
+      "historyDays": 34,
       "trackedDays30": 30.0,
       "wasUnseen": true
     },
@@ -12273,7 +12278,7 @@
       "low30": 23.99,
       "high30": 23.99,
       "typical30": 23.99,
-      "historyDays": 33,
+      "historyDays": 34,
       "trackedDays30": 30.0,
       "wasUnseen": true
     },
@@ -12302,7 +12307,7 @@
       "low30": 314.99,
       "high30": 314.99,
       "typical30": 314.99,
-      "historyDays": 33,
+      "historyDays": 34,
       "trackedDays30": 30.0,
       "wasUnseen": true
     },
@@ -12387,7 +12392,7 @@
       "low30": 149.99,
       "high30": 169.99,
       "typical30": 169.99,
-      "historyDays": 33,
+      "historyDays": 34,
       "trackedDays30": 30.0
     },
     {
@@ -12497,7 +12502,7 @@
       "high30": 879.99,
       "typical30": 879.99,
       "historyDays": 16,
-      "trackedDays30": 15.0
+      "trackedDays30": 15.1
     },
     {
       "id": "wd-5tb-my-passport-portable-storage-external-har-234398",
@@ -12575,7 +12580,7 @@
       "high30": 57.99,
       "typical30": 56.99,
       "historyDays": 22,
-      "trackedDays30": 21.3,
+      "trackedDays30": 21.4,
       "wasUnseen": true
     },
     {
@@ -12841,7 +12846,7 @@
       "low30": 36.99,
       "high30": 39.99,
       "typical30": 36.99,
-      "historyDays": 33,
+      "historyDays": 34,
       "trackedDays30": 30.0,
       "lowest30": true,
       "wasUnseen": true
@@ -12868,7 +12873,7 @@
       "low30": 36.99,
       "high30": 39.99,
       "typical30": 36.99,
-      "historyDays": 33,
+      "historyDays": 34,
       "trackedDays30": 30.0,
       "lowest30": true,
       "wasUnseen": true
@@ -12895,7 +12900,7 @@
       "low30": 38.99,
       "high30": 41.99,
       "typical30": 38.99,
-      "historyDays": 33,
+      "historyDays": 34,
       "trackedDays30": 30.0,
       "lowest30": true,
       "wasUnseen": true
@@ -12982,7 +12987,7 @@
       "low30": 59.99,
       "high30": 69.99,
       "typical30": 59.99,
-      "historyDays": 33,
+      "historyDays": 34,
       "trackedDays30": 30.0,
       "lowest30": true
     },
@@ -13011,7 +13016,7 @@
       "low30": 31.99,
       "high30": 33.99,
       "typical30": 33.99,
-      "historyDays": 33,
+      "historyDays": 34,
       "trackedDays30": 30.0,
       "lowest30": true,
       "wasUnseen": true
@@ -13063,7 +13068,7 @@
       "low30": 35.99,
       "high30": 36.99,
       "typical30": 35.99,
-      "historyDays": 33,
+      "historyDays": 34,
       "trackedDays30": 30.0
     },
     {
@@ -13088,7 +13093,7 @@
       "low30": 109.99,
       "high30": 112.99,
       "typical30": 112.99,
-      "historyDays": 33,
+      "historyDays": 34,
       "trackedDays30": 30.0
     },
     {
@@ -13139,7 +13144,7 @@
       "high30": 1699.99,
       "typical30": 1699.99,
       "historyDays": 2,
-      "trackedDays30": 1.0
+      "trackedDays30": 1.1
     },
     {
       "id": "samsung-galaxy-tab-a11-sm-x230-tablet-11-wuxga-m--00fw7",
@@ -13192,7 +13197,7 @@
       "low30": 1199.99,
       "high30": 1299.99,
       "typical30": 1269.99,
-      "historyDays": 33,
+      "historyDays": 34,
       "trackedDays30": 30.0,
       "lowest30": true
     },
@@ -13294,7 +13299,7 @@
       "low30": 519.99,
       "high30": 530.99,
       "typical30": 529.99,
-      "historyDays": 33,
+      "historyDays": 34,
       "trackedDays30": 30.0
     },
     {
@@ -13399,7 +13404,7 @@
       "low30": 419.99,
       "high30": 435.99,
       "typical30": 419.99,
-      "historyDays": 33,
+      "historyDays": 34,
       "trackedDays30": 30.0
     },
     {
@@ -13424,7 +13429,7 @@
       "low30": 549.99,
       "high30": 562.99,
       "typical30": 562.99,
-      "historyDays": 33,
+      "historyDays": 34,
       "trackedDays30": 30.0
     },
     {
@@ -13449,7 +13454,7 @@
       "low30": 253.99,
       "high30": 262.99,
       "typical30": 259.99,
-      "historyDays": 33,
+      "historyDays": 34,
       "trackedDays30": 30.0
     },
     {
@@ -13630,7 +13635,7 @@
       "low30": 107.99,
       "high30": 199.98,
       "typical30": 129.98,
-      "historyDays": 33,
+      "historyDays": 34,
       "trackedDays30": 20.2,
       "lowest30": true,
       "wasUnseen": true
@@ -13660,7 +13665,7 @@
       "low30": 24.98,
       "high30": 49.99,
       "typical30": 24.98,
-      "historyDays": 33,
+      "historyDays": 34,
       "trackedDays30": 30.0,
       "lowest30": true
     },
@@ -13807,7 +13812,7 @@
       "high30": 99.99,
       "typical30": 99.99,
       "historyDays": 2,
-      "trackedDays30": 1.2
+      "trackedDays30": 1.3
     },
     {
       "id": "tryx-turris-620-cpu-air-cooler-5-0-ips-customiza--00002",
@@ -13834,7 +13839,7 @@
       "low30": 89.99,
       "high30": 129.99,
       "typical30": 114.99,
-      "historyDays": 33,
+      "historyDays": 34,
       "trackedDays30": 30.0,
       "lowest30": true
     },
@@ -13947,7 +13952,7 @@
       "high30": 59.99,
       "typical30": 59.99,
       "historyDays": 12,
-      "trackedDays30": 11.9
+      "trackedDays30": 12.0
     },
     {
       "id": "be-quiet-dark-rock-pro-5-tdp-270w-cpu-cooler-air--00070",
@@ -13974,7 +13979,7 @@
       "low30": 69.9,
       "high30": 79.9,
       "typical30": 69.9,
-      "historyDays": 33,
+      "historyDays": 34,
       "trackedDays30": 30.0,
       "lowest30": true,
       "wasUnseen": true
@@ -14004,7 +14009,7 @@
       "low30": 94.98,
       "high30": 119.99,
       "typical30": 99.98,
-      "historyDays": 33,
+      "historyDays": 34,
       "trackedDays30": 30.0
     },
     {
@@ -14029,7 +14034,7 @@
       "low30": 63.9,
       "high30": 79.9,
       "typical30": 69.9,
-      "historyDays": 33,
+      "historyDays": 34,
       "trackedDays30": 30.0
     },
     {
@@ -14057,7 +14062,7 @@
       "low30": 79.99,
       "high30": 79.99,
       "typical30": 79.99,
-      "historyDays": 33,
+      "historyDays": 34,
       "trackedDays30": 30.0,
       "wasUnseen": true
     },
@@ -14086,7 +14091,7 @@
       "low30": 79.9,
       "high30": 99.9,
       "typical30": 89.9,
-      "historyDays": 33,
+      "historyDays": 34,
       "trackedDays30": 30.0
     },
     {
@@ -14169,7 +14174,7 @@
       "high30": 129.99,
       "typical30": 129.99,
       "historyDays": 11,
-      "trackedDays30": 10.9
+      "trackedDays30": 11.0
     },
     {
       "id": "bose-bass-module-500-wireless-subwoofer-black-942058",
@@ -14193,7 +14198,7 @@
       "low30": 399.0,
       "high30": 429.0,
       "typical30": 399.0,
-      "historyDays": 33,
+      "historyDays": 34,
       "trackedDays30": 30.0,
       "wasUnseen": true
     },
@@ -14274,7 +14279,7 @@
       "low30": 666.99,
       "high30": 899.0,
       "typical30": 899.0,
-      "historyDays": 33,
+      "historyDays": 34,
       "trackedDays30": 30.0
     },
     {
@@ -14302,7 +14307,7 @@
       "low30": 238.99,
       "high30": 349.99,
       "typical30": 349.99,
-      "historyDays": 33,
+      "historyDays": 34,
       "trackedDays30": 30.0,
       "lowest30": true
     },
@@ -14328,7 +14333,7 @@
       "low30": 399.0,
       "high30": 399.0,
       "typical30": 399.0,
-      "historyDays": 33,
+      "historyDays": 34,
       "trackedDays30": 30.0
     },
     {
@@ -14356,33 +14361,8 @@
       "low30": 479.99,
       "high30": 479.99,
       "typical30": 479.99,
-      "historyDays": 33,
+      "historyDays": 34,
       "trackedDays30": 30.0
-    },
-    {
-      "id": "kanto-st28-28-affordable-universal-floor-speaker--000m8",
-      "name": "Kanto ST28 28\" Affordable Universal Floor Speaker Stands for Bookshelf Speakers up to 30 lbs (Pair) - Black",
-      "category": "Hi-Fi Speakers",
-      "price": 149.99,
-      "previousPrice": null,
-      "lastPrice": 149.99,
-      "priceDropped": false,
-      "currency": "USD",
-      "why": "Newegg price $149.99. Verified by the daily refresh — confirm the cart total before buying.",
-      "merchant": "Newegg",
-      "url": "https://www.newegg.com/p/0RC-00GV-000M8",
-      "urlKind": "product",
-      "sku": "0RC-00GV-000M8",
-      "image": "https://c1.neweggimages.com/ProductImageCompressAll1280/A3JXD2505210TX9B5D8.jpg",
-      "imageSource": "newegg-api",
-      "verifiedAt": "2026-12-12T06:21:11Z",
-      "updatedAt": "2026-12-12T06:21:11Z",
-      "autoSeeded": true,
-      "low30": 149.99,
-      "high30": 149.99,
-      "typical30": 149.99,
-      "historyDays": 5,
-      "trackedDays30": 4.9
     },
     {
       "id": "kanto-sp26pl-26-bookshelf-speaker-stands-pair-bl--00005",
@@ -14491,7 +14471,7 @@
       "low30": 16.99,
       "high30": 20.99,
       "typical30": 20.99,
-      "historyDays": 33,
+      "historyDays": 34,
       "trackedDays30": 30.0,
       "lowest30": true
     },
@@ -14520,7 +14500,7 @@
       "low30": 19.99,
       "high30": 22.18,
       "typical30": 22.18,
-      "historyDays": 33,
+      "historyDays": 34,
       "trackedDays30": 30.0,
       "lowest30": true,
       "wasUnseen": true
@@ -14605,7 +14585,7 @@
       "low30": 21.99,
       "high30": 23.63,
       "typical30": 22.91,
-      "historyDays": 33,
+      "historyDays": 34,
       "trackedDays30": 30.0,
       "lowest30": true,
       "wasUnseen": true
@@ -14632,7 +14612,7 @@
       "low30": 28.57,
       "high30": 31.73,
       "typical30": 31.73,
-      "historyDays": 33,
+      "historyDays": 34,
       "trackedDays30": 30.0,
       "wasUnseen": true
     },
@@ -14661,7 +14641,7 @@
       "low30": 26.99,
       "high30": 30.99,
       "typical30": 30.99,
-      "historyDays": 33,
+      "historyDays": 34,
       "trackedDays30": 30.0
     },
     {
@@ -14689,7 +14669,7 @@
       "low30": 23.99,
       "high30": 24.32,
       "typical30": 24.32,
-      "historyDays": 33,
+      "historyDays": 34,
       "trackedDays30": 30.0,
       "wasUnseen": true
     },
@@ -14715,7 +14695,7 @@
       "low30": 22.99,
       "high30": 23.57,
       "typical30": 23.57,
-      "historyDays": 33,
+      "historyDays": 34,
       "trackedDays30": 30.0,
       "wasUnseen": true
     },
@@ -14741,7 +14721,7 @@
       "low30": 39.53,
       "high30": 39.53,
       "typical30": 39.53,
-      "historyDays": 33,
+      "historyDays": 34,
       "trackedDays30": 30.0,
       "wasUnseen": true
     },
@@ -14767,7 +14747,7 @@
       "low30": 37.99,
       "high30": 37.99,
       "typical30": 37.99,
-      "historyDays": 33,
+      "historyDays": 34,
       "trackedDays30": 30.0,
       "wasUnseen": true
     },
@@ -14796,7 +14776,7 @@
       "low30": 10.99,
       "high30": 20.99,
       "typical30": 20.99,
-      "historyDays": 33,
+      "historyDays": 34,
       "trackedDays30": 30.0,
       "lowest30": true
     },
@@ -14822,7 +14802,7 @@
       "low30": 89.57,
       "high30": 90.99,
       "typical30": 89.57,
-      "historyDays": 33,
+      "historyDays": 34,
       "trackedDays30": 30.0,
       "wasUnseen": true
     },
@@ -14851,7 +14831,7 @@
       "low30": 40.57,
       "high30": 40.82,
       "typical30": 40.57,
-      "historyDays": 33,
+      "historyDays": 34,
       "trackedDays30": 30.0,
       "lowest30": true
     },
@@ -14880,7 +14860,7 @@
       "low30": 23.99,
       "high30": 24.99,
       "typical30": 24.99,
-      "historyDays": 33,
+      "historyDays": 34,
       "trackedDays30": 30.0,
       "lowest30": true
     },
@@ -14909,7 +14889,7 @@
       "low30": 14.99,
       "high30": 25.99,
       "typical30": 25.99,
-      "historyDays": 33,
+      "historyDays": 34,
       "trackedDays30": 30.0,
       "lowest30": true
     },
@@ -14938,7 +14918,7 @@
       "low30": 30.99,
       "high30": 30.99,
       "typical30": 30.99,
-      "historyDays": 33,
+      "historyDays": 34,
       "trackedDays30": 30.0
     },
     {
@@ -14966,7 +14946,7 @@
       "low30": 35.99,
       "high30": 35.99,
       "typical30": 35.99,
-      "historyDays": 33,
+      "historyDays": 34,
       "trackedDays30": 30.0
     },
     {
@@ -15051,7 +15031,7 @@
       "high30": 229.99,
       "typical30": 229.99,
       "historyDays": 15,
-      "trackedDays30": 14.4,
+      "trackedDays30": 14.5,
       "lowest30": true
     },
     {
@@ -15160,7 +15140,7 @@
       "low30": 82.99,
       "high30": 119.99,
       "typical30": 119.99,
-      "historyDays": 33,
+      "historyDays": 34,
       "trackedDays30": 30.0,
       "lowest30": true
     },
@@ -15243,7 +15223,7 @@
       "low30": 76.98,
       "high30": 119.99,
       "typical30": 119.99,
-      "historyDays": 33,
+      "historyDays": 34,
       "trackedDays30": 30.0
     },
     {
@@ -15301,7 +15281,7 @@
       "low30": 149.99,
       "high30": 199.99,
       "typical30": 149.99,
-      "historyDays": 33,
+      "historyDays": 34,
       "trackedDays30": 30.0,
       "lowest30": true
     },
@@ -15332,7 +15312,7 @@
       "low30": 99.99,
       "high30": 129.99,
       "typical30": 109.99,
-      "historyDays": 33,
+      "historyDays": 34,
       "trackedDays30": 30.0,
       "lowest30": true
     },
@@ -15385,7 +15365,7 @@
       "high30": 149.99,
       "typical30": 149.99,
       "historyDays": 15,
-      "trackedDays30": 14.7,
+      "trackedDays30": 14.8,
       "wasUnseen": true
     },
     {
@@ -15410,7 +15390,7 @@
       "low30": 19.99,
       "high30": 26.99,
       "typical30": 19.99,
-      "historyDays": 33,
+      "historyDays": 34,
       "trackedDays30": 30.0
     },
     {
@@ -15491,7 +15471,7 @@
       "low30": 164.99,
       "high30": 164.99,
       "typical30": 164.99,
-      "historyDays": 33,
+      "historyDays": 34,
       "trackedDays30": 30.0,
       "wasUnseen": true
     },
@@ -15517,7 +15497,7 @@
       "low30": 29.99,
       "high30": 29.99,
       "typical30": 29.99,
-      "historyDays": 33,
+      "historyDays": 34,
       "trackedDays30": 30.0
     },
     {
@@ -16079,7 +16059,7 @@
       "high30": 199.99,
       "typical30": 199.99,
       "historyDays": 33,
-      "trackedDays30": 10.0
+      "trackedDays30": 10.1
     },
     {
       "id": "brand-logitech-yeti-c922-combo-988-000432",
@@ -16347,7 +16327,7 @@
       "high30": 129.99,
       "typical30": 129.99,
       "historyDays": 29,
-      "trackedDays30": 3.7
+      "trackedDays30": 3.8
     },
     {
       "id": "brand-razer-razer-viper-v3-pro-sentinels-edition",
@@ -16399,7 +16379,7 @@
       "high30": 99.99,
       "typical30": 99.99,
       "historyDays": 13,
-      "trackedDays30": 12.4
+      "trackedDays30": 12.5
     },
     {
       "id": "brand-glorious-model-o-3-wireless-mouse",
@@ -16533,7 +16513,7 @@
       "high30": 39.99,
       "typical30": 37.99,
       "historyDays": 26,
-      "trackedDays30": 22.5,
+      "trackedDays30": 22.6,
       "wasUnseen": true
     },
     {
@@ -17094,7 +17074,7 @@
       "high30": 79.99,
       "typical30": 79.99,
       "historyDays": 25,
-      "trackedDays30": 24.2,
+      "trackedDays30": 24.3,
       "wasUnseen": true
     },
     {
@@ -17121,7 +17101,7 @@
       "high30": 49.99,
       "typical30": 49.99,
       "historyDays": 25,
-      "trackedDays30": 24.2,
+      "trackedDays30": 24.3,
       "wasUnseen": true
     },
     {
@@ -17148,7 +17128,7 @@
       "high30": 249.99,
       "typical30": 219.99,
       "historyDays": 25,
-      "trackedDays30": 24.2,
+      "trackedDays30": 24.3,
       "wasUnseen": true
     },
     {
