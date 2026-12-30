@@ -1,23 +1,23 @@
 {
-  "updatedAt": "2026-12-30T20:21:14Z",
+  "updatedAt": "2026-12-30T21:21:29Z",
   "weekLabel": "Week of Dec 28",
   "title": "What's A Good Deal?",
-  "catalogueRevision": 881,
+  "catalogueRevision": 882,
   "lastRefresh": {
-    "at": "2026-12-30T20:21:14Z",
+    "at": "2026-12-30T21:21:29Z",
     "source": "hourly_refresh",
-    "before": 655,
+    "before": 656,
     "after": 656,
     "added": 1,
-    "removed": 14,
-    "newegg_verified": 535,
+    "removed": 15,
+    "newegg_checked_recently": 536,
     "newegg_not_found": 33,
-    "newegg_checked_recently": 14,
+    "newegg_verified": 14,
     "denon_verified": 3,
     "brand_sales_found": 502,
     "brand_sales_shown": 70,
-    "apiCalls": 734,
-    "images_checked": 6,
+    "apiCalls": 209,
+    "images_checked": 2,
     "images_removed": 0,
     "photos_found": 0,
     "photos_missing": 0
@@ -79,7 +79,7 @@
       "high30": 2199.99,
       "typical30": 1899.99,
       "historyDays": 16,
-      "trackedDays30": 5.1
+      "trackedDays30": 5.2
     },
     {
       "id": "gigabyte-windforce-oc-geforce-rtx-3060-12gb-gddr-932658",
@@ -195,7 +195,7 @@
       "high30": 2099.99,
       "typical30": 2099.99,
       "historyDays": 7,
-      "trackedDays30": 6.4
+      "trackedDays30": 6.5
     },
     {
       "id": "asus-t1-geforce-rtx-5060-ti-8gb-gddr7-oc-edition-126845",
@@ -627,7 +627,7 @@
       "high30": 419.99,
       "typical30": 419.99,
       "historyDays": 49,
-      "trackedDays30": 19.1,
+      "trackedDays30": 19.2,
       "wasUnseen": true
     },
     {
@@ -774,7 +774,7 @@
       "high30": 207.99,
       "typical30": 207.99,
       "historyDays": 28,
-      "trackedDays30": 27.3,
+      "trackedDays30": 27.4,
       "wasUnseen": true
     },
     {
@@ -831,7 +831,7 @@
       "high30": 1099.99,
       "typical30": 699.99,
       "historyDays": 30,
-      "trackedDays30": 29.6,
+      "trackedDays30": 29.7,
       "lowest30": true
     },
     {
@@ -860,7 +860,7 @@
       "high30": 499.99,
       "typical30": 319.99,
       "historyDays": 30,
-      "trackedDays30": 29.5,
+      "trackedDays30": 29.6,
       "lowest30": true
     },
     {
@@ -977,7 +977,7 @@
       "high30": 1099.99,
       "typical30": 1099.99,
       "historyDays": 24,
-      "trackedDays30": 23.6,
+      "trackedDays30": 23.7,
       "lowest30": true
     },
     {
@@ -1006,7 +1006,7 @@
       "high30": 119.99,
       "typical30": 99.99,
       "historyDays": 30,
-      "trackedDays30": 29.5,
+      "trackedDays30": 29.6,
       "wasUnseen": true
     },
     {
@@ -1114,7 +1114,7 @@
       "low30": 149.99,
       "high30": 169.99,
       "typical30": 149.99,
-      "historyDays": 23,
+      "historyDays": 24,
       "trackedDays30": 23.0,
       "wasUnseen": true
     },
@@ -1172,7 +1172,7 @@
       "high30": 1299.99,
       "typical30": 1299.99,
       "historyDays": 30,
-      "trackedDays30": 29.5
+      "trackedDays30": 29.6
     },
     {
       "id": "asrock-pro-series-pro-750b-750-w-atx-3-1-compati-955026",
@@ -1363,8 +1363,8 @@
       "sku": "N82E16817955025",
       "image": "https://c1.neweggimages.com/ProductImageCompressAll1280/17-955-025-01.png",
       "imageSource": "newegg-api",
-      "verifiedAt": "2026-12-30T18:21:08Z",
-      "updatedAt": "2026-12-30T18:21:08Z",
+      "verifiedAt": "2026-12-30T21:21:29Z",
+      "updatedAt": "2026-12-30T21:21:29Z",
       "rating": 4.7,
       "ratingSource": "newegg-api",
       "ratingCount": 19,
@@ -1567,8 +1567,8 @@
       "sku": "N82E16817182453",
       "image": "https://c1.neweggimages.com/ProductImageCompressAll1280/17-182-453-10.jpg",
       "imageSource": "newegg-api",
-      "verifiedAt": "2026-12-30T18:21:08Z",
-      "updatedAt": "2026-12-30T18:21:08Z",
+      "verifiedAt": "2026-12-30T21:21:29Z",
+      "updatedAt": "2026-12-30T21:21:29Z",
       "autoSeeded": true,
       "rating": 4.0,
       "ratingSource": "newegg-api",
@@ -1762,8 +1762,8 @@
       "image": "images/denon-avr-x3800h.jpg",
       "imageSource": "product-page",
       "why": "Sold by Denon at $1,399.00 (MSRP $1,799.00). Official sale on a 9.4-ch 8K Atmos receiver with HEOS streaming.",
-      "verifiedAt": "2026-12-30T20:21:14Z",
-      "updatedAt": "2026-12-30T20:21:14Z",
+      "verifiedAt": "2026-12-30T21:21:29Z",
+      "updatedAt": "2026-12-30T21:21:29Z",
       "low30": 1399.0,
       "high30": 1399.0,
       "typical30": 1399.0,
@@ -1813,8 +1813,8 @@
       "image": "images/denon-avr-x2800h.jpg",
       "imageSource": "product-page",
       "why": "Sold by Denon at $999.00 (MSRP $1,299.00). Official sale on a 7.2-ch 8K Atmos receiver for medium rooms.",
-      "verifiedAt": "2026-12-30T20:21:14Z",
-      "updatedAt": "2026-12-30T20:21:14Z",
+      "verifiedAt": "2026-12-30T21:21:29Z",
+      "updatedAt": "2026-12-30T21:21:29Z",
       "low30": 899.0,
       "high30": 899.0,
       "typical30": 899.0,
@@ -1925,7 +1925,7 @@
       "high30": 399.0,
       "typical30": 399.0,
       "historyDays": 49,
-      "trackedDays30": 27.2,
+      "trackedDays30": 27.3,
       "wasUnseen": true
     },
     {
@@ -2031,7 +2031,7 @@
       "high30": 99.99,
       "typical30": 84.99,
       "historyDays": 49,
-      "trackedDays30": 16.0,
+      "trackedDays30": 16.1,
       "lowest30": true
     },
     {
@@ -2076,8 +2076,8 @@
       "image": "images/denon-home-51.jpg",
       "imageSource": "product-page",
       "why": "Sold by Denon at $1,699.00 (MSRP $1,846.00). Official bundle cut on a wireless Dolby Atmos 5.1 Denon Home system.",
-      "verifiedAt": "2026-12-30T20:21:14Z",
-      "updatedAt": "2026-12-30T20:21:14Z",
+      "verifiedAt": "2026-12-30T21:21:29Z",
+      "updatedAt": "2026-12-30T21:21:29Z",
       "low30": 1515.0,
       "high30": 1699.0,
       "typical30": 1699.0,
@@ -2239,7 +2239,7 @@
       "high30": 106.99,
       "typical30": 106.99,
       "historyDays": 17,
-      "trackedDays30": 16.2,
+      "trackedDays30": 16.3,
       "wasUnseen": true
     },
     {
@@ -2402,7 +2402,7 @@
       "high30": 2399.99,
       "typical30": 1549.99,
       "historyDays": 13,
-      "trackedDays30": 12.4
+      "trackedDays30": 12.5
     },
     {
       "id": "klipsch-the-nines-ii-8-dolby-atmos-powered-speak--00c48",
@@ -2427,7 +2427,7 @@
       "high30": 2399.99,
       "typical30": 1549.99,
       "historyDays": 8,
-      "trackedDays30": 7.4
+      "trackedDays30": 7.5
     },
     {
       "id": "logitech-g560-pc-gaming-speaker-system-with-7-1-121244",
@@ -2701,7 +2701,7 @@
       "high30": 597.0,
       "typical30": 597.0,
       "historyDays": 17,
-      "trackedDays30": 16.2
+      "trackedDays30": 16.3
     },
     {
       "id": "steelseries-arena-7-2-1-bluetooth-gaming-speaker-994002",
@@ -2726,7 +2726,7 @@
       "high30": 369.99,
       "typical30": 369.99,
       "historyDays": 6,
-      "trackedDays30": 5.3
+      "trackedDays30": 5.4
     },
     {
       "id": "edifier-r19-bluetooth-2-0-speaker-bluetooth-aux-377001",
@@ -2744,14 +2744,14 @@
       "sku": "N82E16886377001",
       "image": "https://c1.neweggimages.com/ProductImageCompressAll1280/86-377-001-01.jpg",
       "imageSource": "newegg-api",
-      "verifiedAt": "2026-12-30T18:21:08Z",
-      "updatedAt": "2026-12-30T18:21:08Z",
+      "verifiedAt": "2026-12-30T21:21:29Z",
+      "updatedAt": "2026-12-30T21:21:29Z",
       "autoSeeded": true,
       "low30": 69.99,
       "high30": 69.99,
       "typical30": 69.99,
       "historyDays": 2,
-      "trackedDays30": 1.6
+      "trackedDays30": 1.7
     },
     {
       "id": "cooler-master-td500-mesh-high-airflow-atx-mid-to-119484",
@@ -2807,7 +2807,7 @@
       "low30": 54.99,
       "high30": 55.94,
       "typical30": 55.94,
-      "historyDays": 45,
+      "historyDays": 46,
       "trackedDays30": 30.0,
       "wasUnseen": true
     },
@@ -3593,8 +3593,8 @@
       "url": "https://www.newegg.com/p/N82E16820982339",
       "urlKind": "product",
       "sku": "N82E16820982339",
-      "verifiedAt": "2026-12-30T18:21:08Z",
-      "updatedAt": "2026-12-30T18:21:08Z",
+      "verifiedAt": "2026-12-30T21:21:29Z",
+      "updatedAt": "2026-12-30T21:21:29Z",
       "autoSeeded": true,
       "rating": 4.3,
       "ratingSource": "newegg-api",
@@ -3605,7 +3605,7 @@
       "high30": 1049.99,
       "typical30": 999.99,
       "historyDays": 48,
-      "trackedDays30": 26.2,
+      "trackedDays30": 26.3,
       "wasUnseen": true
     },
     {
@@ -3692,7 +3692,7 @@
       "high30": 474.99,
       "typical30": 474.99,
       "historyDays": 19,
-      "trackedDays30": 18.2,
+      "trackedDays30": 18.3,
       "wasUnseen": true
     },
     {
@@ -3859,7 +3859,7 @@
       "high30": 849.99,
       "typical30": 640.99,
       "historyDays": 17,
-      "trackedDays30": 16.8
+      "trackedDays30": 16.9
     },
     {
       "id": "corsair-vengeance-lpx-32gb-2-x-16gb-ddr4-3200-pc-236737",
@@ -4253,7 +4253,7 @@
       "high30": 79.99,
       "typical30": 73.99,
       "historyDays": 16,
-      "trackedDays30": 15.6
+      "trackedDays30": 15.7
     },
     {
       "id": "kingspec-oneboom-x400-2280-1tb-m-2-nvme-1-4-pcie-971002",
@@ -4439,8 +4439,8 @@
       "url": "https://www.newegg.com/p/N82E16820147921",
       "urlKind": "product",
       "sku": "N82E16820147921",
-      "verifiedAt": "2026-12-30T18:21:08Z",
-      "updatedAt": "2026-12-30T18:21:08Z",
+      "verifiedAt": "2026-12-30T21:21:29Z",
+      "updatedAt": "2026-12-30T21:21:29Z",
       "autoSeeded": true,
       "rating": 4.8,
       "ratingSource": "newegg-api",
@@ -4508,7 +4508,7 @@
       "high30": 1540.99,
       "typical30": 1540.99,
       "historyDays": 28,
-      "trackedDays30": 27.1,
+      "trackedDays30": 27.2,
       "wasUnseen": true
     },
     {
@@ -4537,7 +4537,7 @@
       "high30": 1299.99,
       "typical30": 1249.99,
       "historyDays": 30,
-      "trackedDays30": 29.5,
+      "trackedDays30": 29.6,
       "lowest30": true,
       "wasUnseen": true
     },
@@ -4627,7 +4627,7 @@
       "high30": 2199.99,
       "typical30": 2049.99,
       "historyDays": 16,
-      "trackedDays30": 15.6,
+      "trackedDays30": 15.7,
       "lowest30": true,
       "wasUnseen": true
     },
@@ -4657,7 +4657,7 @@
       "high30": 1899.99,
       "typical30": 1899.99,
       "historyDays": 29,
-      "trackedDays30": 28.9,
+      "trackedDays30": 29.0,
       "wasUnseen": true
     },
     {
@@ -4800,7 +4800,7 @@
       "high30": 1619.0,
       "typical30": 1579.0,
       "historyDays": 7,
-      "trackedDays30": 6.0
+      "trackedDays30": 6.1
     },
     {
       "id": "thermaltake-lcgs-ne-5760s-h16-gaming-desktop-amd-100176",
@@ -4828,7 +4828,7 @@
       "high30": 1199.99,
       "typical30": 1199.99,
       "historyDays": 4,
-      "trackedDays30": 3.0
+      "trackedDays30": 3.1
     },
     {
       "id": "abs-cyclone-aqua-prebuilt-gaming-pc-windows-11-i-362067",
@@ -4856,7 +4856,7 @@
       "high30": 1899.99,
       "typical30": 1899.99,
       "historyDays": 12,
-      "trackedDays30": 11.2
+      "trackedDays30": 11.3
     },
     {
       "id": "abs-flux-ii-aqua-prebuilt-gaming-pc-windows-11-i-362068",
@@ -4884,7 +4884,7 @@
       "high30": 1899.99,
       "typical30": 1899.99,
       "historyDays": 10,
-      "trackedDays30": 9.9
+      "trackedDays30": 10.0
     },
     {
       "id": "msi-gaming-desktop-pc-codex-r2-b14nvm7-438us-int-151664",
@@ -4941,7 +4941,7 @@
       "high30": 1759.99,
       "typical30": 1759.99,
       "historyDays": 7,
-      "trackedDays30": 6.0
+      "trackedDays30": 6.1
     },
     {
       "id": "abs-eurus-aqua-prebuilt-gaming-pc-windows-11-int-362064",
@@ -5534,8 +5534,8 @@
       "sku": "N82E16813144736",
       "image": "https://c1.neweggimages.com/ProductImageCompressAll1280/13-144-736-06.jpg",
       "imageSource": "newegg-api",
-      "verifiedAt": "2026-12-30T18:21:08Z",
-      "updatedAt": "2026-12-30T18:21:08Z",
+      "verifiedAt": "2026-12-30T21:21:29Z",
+      "updatedAt": "2026-12-30T21:21:29Z",
       "autoSeeded": true,
       "rating": 5.0,
       "ratingSource": "newegg-api",
@@ -5627,7 +5627,7 @@
       "high30": 2299.99,
       "typical30": 1759.99,
       "historyDays": 13,
-      "trackedDays30": 12.4
+      "trackedDays30": 12.5
     },
     {
       "id": "aorus-15-series-15-15-laptop-intel-core-ultra-7-725224",
@@ -5756,7 +5756,7 @@
       "high30": 2999.0,
       "typical30": 2799.0,
       "historyDays": 28,
-      "trackedDays30": 27.1,
+      "trackedDays30": 27.2,
       "lowest30": true,
       "wasUnseen": true
     },
@@ -5788,7 +5788,7 @@
       "high30": 1959.99,
       "typical30": 1749.99,
       "historyDays": 28,
-      "trackedDays30": 27.4,
+      "trackedDays30": 27.5,
       "lowest30": true,
       "wasUnseen": true
     },
@@ -5923,8 +5923,8 @@
       "low30": 2343.99,
       "high30": 2346.99,
       "typical30": 2346.99,
-      "historyDays": 27,
-      "trackedDays30": 16.1,
+      "historyDays": 28,
+      "trackedDays30": 16.2,
       "lowest30": true,
       "wasUnseen": true
     },
@@ -6104,7 +6104,7 @@
       "low30": 2649.99,
       "high30": 3006.99,
       "typical30": 3006.99,
-      "historyDays": 24,
+      "historyDays": 25,
       "trackedDays30": 24.0
     },
     {
@@ -6746,7 +6746,7 @@
       "high30": 1499.99,
       "typical30": 1499.99,
       "historyDays": 1,
-      "trackedDays30": 0.0
+      "trackedDays30": 0.1
     },
     {
       "id": "lg-48-inch-class-oled-evo-ai-4k-c6-series-smart--007p8",
@@ -6862,7 +6862,7 @@
       "category": "TVs",
       "price": 249.99,
       "previousPrice": null,
-      "lastPrice": null,
+      "lastPrice": 249.99,
       "priceDropped": false,
       "currency": "USD",
       "why": "Newegg price $249.99. Verified by the daily refresh — confirm the cart total before buying.",
@@ -6872,14 +6872,14 @@
       "sku": "16C-000P-007Y6",
       "image": "https://c1.neweggimages.com/ProductImageCompressAll1280/V0MTD26120500VVZN5E.jpg",
       "imageSource": "newegg-api",
-      "verifiedAt": "2026-12-30T18:21:08Z",
-      "updatedAt": "2026-12-30T18:21:08Z",
+      "verifiedAt": "2026-12-30T21:21:29Z",
+      "updatedAt": "2026-12-30T21:21:29Z",
       "autoSeeded": true,
       "low30": 249.99,
       "high30": 249.99,
       "typical30": 249.99,
       "historyDays": 1,
-      "trackedDays30": 0.1
+      "trackedDays30": 0.2
     },
     {
       "id": "lg-50-class-nano-4k-uhd-nu700-ai-smart-tv-with-h--007z6",
@@ -6887,7 +6887,7 @@
       "category": "TVs",
       "price": 329.99,
       "previousPrice": null,
-      "lastPrice": null,
+      "lastPrice": 329.99,
       "priceDropped": false,
       "currency": "USD",
       "why": "Newegg price $329.99. Verified by the daily refresh — confirm the cart total before buying.",
@@ -6897,14 +6897,14 @@
       "sku": "16C-000P-007Z6",
       "image": "https://c1.neweggimages.com/ProductImageCompressAll1280/V0MTD26120500WUYX85.jpg",
       "imageSource": "newegg-api",
-      "verifiedAt": "2026-12-30T18:21:08Z",
-      "updatedAt": "2026-12-30T18:21:08Z",
+      "verifiedAt": "2026-12-30T21:21:29Z",
+      "updatedAt": "2026-12-30T21:21:29Z",
       "autoSeeded": true,
       "low30": 329.99,
       "high30": 329.99,
       "typical30": 329.99,
       "historyDays": 1,
-      "trackedDays30": 0.1
+      "trackedDays30": 0.2
     },
     {
       "id": "adesso-8-x-5-graphic-tablet-graphics-tablet-8-x--00020",
@@ -6954,7 +6954,7 @@
       "high30": 163.99,
       "typical30": 158.99,
       "historyDays": 8,
-      "trackedDays30": 7.5
+      "trackedDays30": 7.6
     },
     {
       "id": "samsung-galaxy-z-flip8-sm-f776u-256-gb-smartphon--01w94",
@@ -7115,7 +7115,7 @@
       "low30": 289.99,
       "high30": 299.99,
       "typical30": 295.99,
-      "historyDays": 48,
+      "historyDays": 49,
       "trackedDays30": 30.0
     },
     {
@@ -7217,7 +7217,7 @@
       "high30": 655.99,
       "typical30": 654.99,
       "historyDays": 28,
-      "trackedDays30": 27.7
+      "trackedDays30": 27.8
     },
     {
       "id": "samsung-galaxy-s26-fe-enterprise-edition-128gb-u--021c8",
@@ -7242,7 +7242,7 @@
       "high30": 849.99,
       "typical30": 841.99,
       "historyDays": 14,
-      "trackedDays30": 13.0
+      "trackedDays30": 13.1
     },
     {
       "id": "samsung-galaxy-s26-fe-enterprise-edition-256gb-u--021v5",
@@ -7267,7 +7267,7 @@
       "high30": 899.99,
       "typical30": 899.99,
       "historyDays": 13,
-      "trackedDays30": 12.1
+      "trackedDays30": 12.2
     },
     {
       "id": "samsung-galaxy-s26-sm-s942u-128-gb-smartphone-6--020m7",
@@ -7320,7 +7320,7 @@
       "high30": 24.99,
       "typical30": 24.99,
       "historyDays": 3,
-      "trackedDays30": 2.9
+      "trackedDays30": 3.0
     },
     {
       "id": "razer-viper-v3-hyperspeed-wireless-esports-gamin--00375",
@@ -7515,7 +7515,7 @@
       "high30": 129.99,
       "typical30": 129.99,
       "historyDays": 15,
-      "trackedDays30": 14.3,
+      "trackedDays30": 14.4,
       "wasUnseen": true
     },
     {
@@ -7599,7 +7599,7 @@
       "high30": 33.99,
       "typical30": 29.99,
       "historyDays": 28,
-      "trackedDays30": 27.4,
+      "trackedDays30": 27.5,
       "wasUnseen": true
     },
     {
@@ -7685,7 +7685,7 @@
       "high30": 99.99,
       "typical30": 99.99,
       "historyDays": 4,
-      "trackedDays30": 3.9
+      "trackedDays30": 4.0
     },
     {
       "id": "logitech-g305-lightspeed-wireless-gaming-mouse-h-197308",
@@ -7769,7 +7769,7 @@
       "high30": 49.99,
       "typical30": 39.99,
       "historyDays": 24,
-      "trackedDays30": 23.0
+      "trackedDays30": 23.1
     },
     {
       "id": "corsair-katar-pro-ultra-light-gaming-mouse-symme--002z6",
@@ -7878,7 +7878,7 @@
       "high30": 48.98,
       "typical30": 46.98,
       "historyDays": 49,
-      "trackedDays30": 18.0,
+      "trackedDays30": 18.1,
       "lowest30": true,
       "wasUnseen": true
     },
@@ -8096,8 +8096,8 @@
       "sku": "N82E16826153382",
       "image": "https://c1.neweggimages.com/ProductImageCompressAll1280/26-153-382-02.jpg",
       "imageSource": "newegg-api",
-      "verifiedAt": "2026-12-30T18:21:08Z",
-      "updatedAt": "2026-12-30T18:21:08Z",
+      "verifiedAt": "2026-12-30T21:21:29Z",
+      "updatedAt": "2026-12-30T21:21:29Z",
       "autoSeeded": true,
       "low30": 119.0,
       "high30": 129.99,
@@ -8241,7 +8241,7 @@
       "high30": 123.99,
       "typical30": 89.99,
       "historyDays": 36,
-      "trackedDays30": 10.9
+      "trackedDays30": 11.0
     },
     {
       "id": "steelseries-arctis-nova-3x-wireless-multi-platfo-249292",
@@ -8399,7 +8399,7 @@
       "low30": 119.99,
       "high30": 119.99,
       "typical30": 119.99,
-      "historyDays": 25,
+      "historyDays": 26,
       "trackedDays30": 25.0
     },
     {
@@ -8445,8 +8445,8 @@
       "sku": "0TH-0014-00024",
       "image": "https://c1.neweggimages.com/ProductImageCompressAll1280/0TH-0014-00024-05.jpg",
       "imageSource": "newegg-api",
-      "verifiedAt": "2026-12-30T18:21:08Z",
-      "updatedAt": "2026-12-30T18:21:08Z",
+      "verifiedAt": "2026-12-30T21:21:29Z",
+      "updatedAt": "2026-12-30T21:21:29Z",
       "autoSeeded": true,
       "low30": 83.99,
       "high30": 84.99,
@@ -8732,7 +8732,7 @@
       "high30": 29.99,
       "typical30": 29.99,
       "historyDays": 24,
-      "trackedDays30": 23.4
+      "trackedDays30": 23.5
     },
     {
       "id": "maxell-bass-13-wireless-headphone-with-mic-black--004x4",
@@ -8757,7 +8757,7 @@
       "high30": 32.99,
       "typical30": 32.99,
       "historyDays": 24,
-      "trackedDays30": 23.4
+      "trackedDays30": 23.5
     },
     {
       "id": "morpheus-360-bluetooth-headphones-wireless-headp--00004",
@@ -8814,7 +8814,7 @@
       "high30": 39.99,
       "typical30": 39.99,
       "historyDays": 24,
-      "trackedDays30": 20.8
+      "trackedDays30": 20.9
     },
     {
       "id": "audio-technica-ath-m20xbt-wireless-over-ear-head-402291",
@@ -9158,7 +9158,7 @@
       "high30": 18.99,
       "typical30": 18.99,
       "historyDays": 27,
-      "trackedDays30": 26.2,
+      "trackedDays30": 26.3,
       "wasUnseen": true
     },
     {
@@ -9239,7 +9239,7 @@
       "high30": 30.99,
       "typical30": 30.99,
       "historyDays": 20,
-      "trackedDays30": 19.1,
+      "trackedDays30": 19.2,
       "wasUnseen": true
     },
     {
@@ -9446,6 +9446,33 @@
       "trackedDays30": 30.0
     },
     {
+      "id": "ultimate-ears-everboom-wireless-bluetooth-speake-247042",
+      "name": "Ultimate Ears EVERBOOM Wireless Bluetooth Speaker - Charcoal Black",
+      "category": "Wireless Speakers",
+      "price": 149.99,
+      "previousPrice": 269.99,
+      "lastPrice": null,
+      "priceDropped": false,
+      "currency": "USD",
+      "why": "Newegg price $149.99, down from $269.99 (save $120.00). Verified by the daily refresh — confirm the cart total before buying.",
+      "merchant": "Newegg",
+      "url": "https://www.newegg.com/p/N82E16855247042",
+      "urlKind": "product",
+      "sku": "N82E16855247042",
+      "image": "https://c1.neweggimages.com/ProductImageCompressAll1280/55-247-042-33.jpg",
+      "imageSource": "newegg-api",
+      "verifiedAt": "2026-12-30T21:21:29Z",
+      "updatedAt": "2026-12-30T21:21:29Z",
+      "autoSeeded": true,
+      "low30": 149.99,
+      "high30": 179.99,
+      "typical30": 149.99,
+      "historyDays": 49,
+      "trackedDays30": 17.6,
+      "lowest30": true,
+      "wasUnseen": true
+    },
+    {
       "id": "jlab-jbuds-party-portable-bluetooth-speaker-syst--00007",
       "name": "JLab JBuds Party Portable Bluetooth Speaker System - 30 W RMS - Cyan - 60 Hz to 20 kHz - Battery Rechargeable",
       "category": "Wireless Speakers",
@@ -9528,35 +9555,6 @@
       "typical30": 99.0,
       "historyDays": 49,
       "trackedDays30": 30.0,
-      "wasUnseen": true
-    },
-    {
-      "id": "bose-soundlink-flex-bluetooth-speaker-2nd-gen-po-772093",
-      "name": "Bose SoundLink Flex Bluetooth Speaker (2nd Gen) - Portable Outdoor Speaker with Hi-Fi Audio, Waterproof and Dustproof, USB-C, Up to 12 Hours Battery Life, Rosewood Mauve - Limited Edition Color",
-      "category": "Wireless Speakers",
-      "price": 99.0,
-      "previousPrice": 159.0,
-      "lastPrice": 99.0,
-      "priceDropped": false,
-      "currency": "USD",
-      "why": "Newegg price $99.00, down from $159.00 (save $60.00). Verified by the daily refresh — confirm the cart total before buying.",
-      "merchant": "Newegg",
-      "url": "https://www.newegg.com/p/N82E16855772093",
-      "urlKind": "product",
-      "sku": "N82E16855772093",
-      "image": "https://c1.neweggimages.com/ProductImageCompressAll1280/55-772-093-10.jpg",
-      "imageSource": "newegg-api",
-      "verifiedAt": "2026-12-27T20:21:16Z",
-      "updatedAt": "2026-12-27T20:21:16Z",
-      "autoSeeded": true,
-      "rating": 5.0,
-      "ratingSource": "newegg-api",
-      "ratingCount": 1,
-      "low30": 99.0,
-      "high30": 99.0,
-      "typical30": 99.0,
-      "historyDays": 49,
-      "trackedDays30": 21.3,
       "wasUnseen": true
     },
     {
@@ -9713,8 +9711,8 @@
       "sku": "N82E16855247036",
       "image": "https://c1.neweggimages.com/ProductImageCompressAll1280/55-247-036-19.png",
       "imageSource": "newegg-api",
-      "verifiedAt": "2026-12-30T18:21:08Z",
-      "updatedAt": "2026-12-30T18:21:08Z",
+      "verifiedAt": "2026-12-30T21:21:29Z",
+      "updatedAt": "2026-12-30T21:21:29Z",
       "autoSeeded": true,
       "dropAmount": 50.0,
       "droppedAt": "2026-12-30T12:21:07Z",
@@ -9722,7 +9720,7 @@
       "high30": 149.99,
       "typical30": 109.99,
       "historyDays": 30,
-      "trackedDays30": 29.5,
+      "trackedDays30": 29.6,
       "lowest30": true
     },
     {
@@ -9908,7 +9906,7 @@
       "high30": 899.99,
       "typical30": 599.99,
       "historyDays": 13,
-      "trackedDays30": 12.4
+      "trackedDays30": 12.5
     },
     {
       "id": "bose-soundlink-max-portable-bluetooth-speaker-bl-772064",
@@ -9983,7 +9981,7 @@
       "high30": 39.99,
       "typical30": 39.99,
       "historyDays": 27,
-      "trackedDays30": 26.6
+      "trackedDays30": 26.7
     },
     {
       "id": "razer-wolverine-v3-pro-wireless-gaming-controlle--00037",
@@ -10036,7 +10034,7 @@
       "low30": 119.99,
       "high30": 149.99,
       "typical30": 119.99,
-      "historyDays": 24,
+      "historyDays": 25,
       "trackedDays30": 24.0,
       "lowest30": true
     },
@@ -10143,7 +10141,7 @@
       "high30": 99.99,
       "typical30": 99.99,
       "historyDays": 27,
-      "trackedDays30": 26.2
+      "trackedDays30": 26.3
     },
     {
       "id": "ps5-dualsense-wireless-controller-rhythm-blue-fo--000r5",
@@ -10361,7 +10359,7 @@
       "high30": 100.99,
       "typical30": 100.99,
       "historyDays": 24,
-      "trackedDays30": 23.9
+      "trackedDays30": 24.0
     },
     {
       "id": "hori-nintendo-switch-split-pad-compact-ergonomic-097036",
@@ -10436,7 +10434,7 @@
       "high30": 219.99,
       "typical30": 219.99,
       "historyDays": 17,
-      "trackedDays30": 16.2
+      "trackedDays30": 16.3
     },
     {
       "id": "steelseries-aeon-pro-wireless-controller-for-xbo-249330",
@@ -10461,7 +10459,7 @@
       "high30": 259.99,
       "typical30": 259.99,
       "historyDays": 14,
-      "trackedDays30": 13.8
+      "trackedDays30": 13.9
     },
     {
       "id": "ps5-dualsense-wireless-controller-white-for-ps5--000m2",
@@ -10972,7 +10970,7 @@
       "high30": 199.99,
       "typical30": 199.99,
       "historyDays": 8,
-      "trackedDays30": 7.5
+      "trackedDays30": 7.6
     },
     {
       "id": "panasonic-lavalier-wx-sm410-rugged-wired-electre--00038",
@@ -11026,7 +11024,7 @@
       "high30": 39.99,
       "typical30": 31.99,
       "historyDays": 4,
-      "trackedDays30": 3.5
+      "trackedDays30": 3.6
     },
     {
       "id": "logitech-c920s-hd-pro-usb-1080p-webcam-with-priv-197335",
@@ -11054,7 +11052,7 @@
       "high30": 59.99,
       "typical30": 54.99,
       "historyDays": 8,
-      "trackedDays30": 7.5
+      "trackedDays30": 7.6
     },
     {
       "id": "razer-seiren-v3-mini-wired-ultra-compact-condens--00010",
@@ -11316,7 +11314,7 @@
       "low30": 49.99,
       "high30": 49.99,
       "typical30": 49.99,
-      "historyDays": 17,
+      "historyDays": 18,
       "trackedDays30": 17.0
     },
     {
@@ -11392,7 +11390,7 @@
       "high30": 89.99,
       "typical30": 89.99,
       "historyDays": 8,
-      "trackedDays30": 7.5
+      "trackedDays30": 7.6
     },
     {
       "id": "logitech-meetup-and-expansion-mic-4k-video-and-a-197266",
@@ -11417,7 +11415,7 @@
       "high30": 829.0,
       "typical30": 829.0,
       "historyDays": 8,
-      "trackedDays30": 7.5
+      "trackedDays30": 7.6
     },
     {
       "id": "logitech-mevo-core-wireless-hd-live-streaming-ca--00ec5",
@@ -11442,7 +11440,7 @@
       "high30": 999.0,
       "typical30": 999.0,
       "historyDays": 8,
-      "trackedDays30": 7.5
+      "trackedDays30": 7.6
     },
     {
       "id": "adesso-cybertrack-h8-webcam-1080p-full-hd-with-a--00087",
@@ -11467,7 +11465,7 @@
       "high30": 48.99,
       "typical30": 48.99,
       "historyDays": 8,
-      "trackedDays30": 7.5
+      "trackedDays30": 7.6
     },
     {
       "id": "logitech-g-yeti-orb-condenser-rgb-usb-gaming-mic-121269",
@@ -11485,8 +11483,8 @@
       "sku": "N82E16836121269",
       "image": "https://c1.neweggimages.com/ProductImageCompressAll1280/36-121-269-02.jpg",
       "imageSource": "newegg-api",
-      "verifiedAt": "2026-12-30T18:21:08Z",
-      "updatedAt": "2026-12-30T18:21:08Z",
+      "verifiedAt": "2026-12-30T21:21:29Z",
+      "updatedAt": "2026-12-30T21:21:29Z",
       "autoSeeded": true,
       "rating": 4.5,
       "ratingSource": "newegg-api",
@@ -11495,7 +11493,7 @@
       "high30": 69.99,
       "typical30": 69.99,
       "historyDays": 49,
-      "trackedDays30": 17.1
+      "trackedDays30": 17.2
     },
     {
       "id": "tripp-lite-series-ngi-s08c2p8-4-ethernet-switch--004h4",
@@ -11573,7 +11571,7 @@
       "low30": 219.99,
       "high30": 219.99,
       "typical30": 219.99,
-      "historyDays": 27,
+      "historyDays": 28,
       "trackedDays30": 27.0,
       "wasUnseen": true
     },
@@ -11629,7 +11627,7 @@
       "high30": 79.99,
       "typical30": 40.78,
       "historyDays": 18,
-      "trackedDays30": 17.3
+      "trackedDays30": 17.4
     },
     {
       "id": "tp-link-ax3000-wifi-6-router-archer-ax55-pro-mul-704685",
@@ -11657,7 +11655,7 @@
       "high30": 149.99,
       "typical30": 79.99,
       "historyDays": 17,
-      "trackedDays30": 16.6
+      "trackedDays30": 16.7
     },
     {
       "id": "wavlink-be6500-usb-wifi-7-adapter-for-desktop-pc-932005",
@@ -11823,7 +11821,7 @@
       "low30": 119.99,
       "high30": 179.99,
       "typical30": 139.99,
-      "historyDays": 27,
+      "historyDays": 28,
       "trackedDays30": 27.0
     },
     {
@@ -12341,7 +12339,7 @@
       "high30": 129.99,
       "typical30": 79.99,
       "historyDays": 15,
-      "trackedDays30": 14.3,
+      "trackedDays30": 14.4,
       "lowest30": true
     },
     {
@@ -13179,7 +13177,7 @@
       "high30": 1699.99,
       "typical30": 1699.99,
       "historyDays": 17,
-      "trackedDays30": 16.6,
+      "trackedDays30": 16.7,
       "wasUnseen": true
     },
     {
@@ -13651,7 +13649,7 @@
       "high30": 2901.99,
       "typical30": 2901.99,
       "historyDays": 49,
-      "trackedDays30": 5.4
+      "trackedDays30": 5.5
     },
     {
       "id": "cooler-master-v4-alpha-3dhp-cpu-air-cooler-paten-103386",
@@ -13908,7 +13906,7 @@
       "high30": 84.99,
       "typical30": 84.99,
       "historyDays": 2,
-      "trackedDays30": 1.0
+      "trackedDays30": 1.1
     },
     {
       "id": "sudokoo-energlo-240-white-liquid-cooler-240mm-ai--00007",
@@ -14074,7 +14072,7 @@
       "high30": 99.99,
       "typical30": 99.99,
       "historyDays": 17,
-      "trackedDays30": 16.8,
+      "trackedDays30": 16.9,
       "wasUnseen": true
     },
     {
@@ -14093,8 +14091,8 @@
       "sku": "N82E16835269050",
       "image": "https://c1.neweggimages.com/ProductImageCompressAll1280/35-269-050-01.jpg",
       "imageSource": "newegg-api",
-      "verifiedAt": "2026-12-30T18:21:08Z",
-      "updatedAt": "2026-12-30T18:21:08Z",
+      "verifiedAt": "2026-12-30T21:21:29Z",
+      "updatedAt": "2026-12-30T21:21:29Z",
       "autoSeeded": true,
       "low30": 63.9,
       "high30": 69.9,
@@ -14441,8 +14439,8 @@
       "sku": "18M-00Y3-00019",
       "image": "https://c1.neweggimages.com/ProductImageCompressAll1280/BZ9SD2507310Y7P78B0.jpg",
       "imageSource": "newegg-api",
-      "verifiedAt": "2026-12-30T18:21:08Z",
-      "updatedAt": "2026-12-30T18:21:08Z",
+      "verifiedAt": "2026-12-30T21:21:29Z",
+      "updatedAt": "2026-12-30T21:21:29Z",
       "autoSeeded": true,
       "low30": 299.99,
       "high30": 299.99,
@@ -14501,7 +14499,7 @@
       "low30": 149.99,
       "high30": 149.99,
       "typical30": 149.99,
-      "historyDays": 9,
+      "historyDays": 10,
       "trackedDays30": 9.0
     },
     {
@@ -14655,7 +14653,7 @@
       "high30": 1399.99,
       "typical30": 1399.99,
       "historyDays": 10,
-      "trackedDays30": 9.1
+      "trackedDays30": 9.2
     },
     {
       "id": "edifier-r1700bt-bluetooth-bookshelf-speakers-act--00015",
@@ -14786,7 +14784,7 @@
       "high30": 139.99,
       "typical30": 139.99,
       "historyDays": 23,
-      "trackedDays30": 15.6
+      "trackedDays30": 15.7
     },
     {
       "id": "edifier-r2000db-powered-bluetooth-bookshelf-spea--00020",
@@ -14811,7 +14809,7 @@
       "high30": 399.99,
       "typical30": 399.99,
       "historyDays": 23,
-      "trackedDays30": 15.5
+      "trackedDays30": 15.6
     },
     {
       "id": "kanto-yu4-2nd-gen-160w-powered-bookshelf-speaker--00281",
@@ -15018,7 +15016,7 @@
       "high30": 16.99,
       "typical30": 16.99,
       "historyDays": 6,
-      "trackedDays30": 5.3
+      "trackedDays30": 5.4
     },
     {
       "id": "belkin-usb-c-to-usb-c-braided-cable-240w-6-56-ft-590602",
@@ -15043,7 +15041,7 @@
       "high30": 22.99,
       "typical30": 22.99,
       "historyDays": 7,
-      "trackedDays30": 6.0
+      "trackedDays30": 6.1
     },
     {
       "id": "omni-gear-hdmi-2-hdmi-6-ft-black-hdmi-to-hdmi-2-189053",
@@ -15179,7 +15177,7 @@
       "high30": 29.16,
       "typical30": 29.16,
       "historyDays": 7,
-      "trackedDays30": 6.7
+      "trackedDays30": 6.8
     },
     {
       "id": "nippon-labs-displayport-cable-dp-cable-15ft-4k-6-816165",
@@ -15294,7 +15292,7 @@
       "high30": 20.08,
       "typical30": 20.08,
       "historyDays": 24,
-      "trackedDays30": 23.3
+      "trackedDays30": 23.4
     },
     {
       "id": "nippon-labs-20dp14-hdmi21-6mm-displayport-1-4-to-356615",
@@ -15626,7 +15624,7 @@
       "high30": 83.99,
       "typical30": 83.99,
       "historyDays": 3,
-      "trackedDays30": 2.0
+      "trackedDays30": 2.1
     },
     {
       "id": "rosewill-neon-s96-wireless-mechanical-gaming-key-201141",
@@ -15874,7 +15872,7 @@
       "high30": 259.99,
       "typical30": 159.99,
       "historyDays": 15,
-      "trackedDays30": 14.3
+      "trackedDays30": 14.4
     },
     {
       "id": "logitech-g-pro-x-tkl-rapid-tenkeyless-wired-gami--011t4",
@@ -16169,7 +16167,7 @@
       "high30": 9.99,
       "typical30": 9.99,
       "historyDays": 6,
-      "trackedDays30": 5.2
+      "trackedDays30": 5.3
     },
     {
       "id": "brand-lofree-flow-key-caps-blind-box",
@@ -16627,7 +16625,7 @@
       "high30": 67.99,
       "typical30": 67.99,
       "historyDays": 49,
-      "trackedDays30": 14.2,
+      "trackedDays30": 14.3,
       "wasUnseen": true
     },
     {
@@ -16789,7 +16787,7 @@
       "high30": 19.99,
       "typical30": 19.99,
       "historyDays": 48,
-      "trackedDays30": 4.6
+      "trackedDays30": 4.7
     },
     {
       "id": "brand-glorious-model-d-3-wireless-mouse",
@@ -16814,7 +16812,7 @@
       "low30": 99.99,
       "high30": 99.99,
       "typical30": 99.99,
-      "historyDays": 28,
+      "historyDays": 29,
       "trackedDays30": 28.0,
       "wasUnseen": true
     },
@@ -17003,7 +17001,7 @@
       "high30": 109.99,
       "typical30": 109.99,
       "historyDays": 14,
-      "trackedDays30": 7.7
+      "trackedDays30": 7.8
     },
     {
       "id": "brand-razer-razer-barracuda-x",
@@ -17162,7 +17160,7 @@
       "high30": 48.99,
       "typical30": 48.99,
       "historyDays": 49,
-      "trackedDays30": 21.4,
+      "trackedDays30": 21.5,
       "wasUnseen": true
     },
     {
@@ -17539,7 +17537,7 @@
       "high30": 31.99,
       "typical30": 31.99,
       "historyDays": 6,
-      "trackedDays30": 5.5
+      "trackedDays30": 5.6
     },
     {
       "id": "brand-satechi-vegan-leather-findall-glasses-case",
